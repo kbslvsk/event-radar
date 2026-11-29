@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-11-28T12:38:38.390Z",
+ "updatedAt": "2026-11-29T12:52:55.610Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-11-28T12:38:38.390Z",
+   "updatedAt": "2026-11-29T12:52:55.610Z",
    "count": 22,
    "events": [
     {
@@ -254,8 +254,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-11-28T12:38:38.390Z",
-   "count": 18,
+   "updatedAt": "2026-11-29T12:52:55.610Z",
+   "count": 21,
    "events": [
     {
      "id": "rfa-2026-12-11",
@@ -269,19 +269,6 @@ const AUTO_DATA = {
      "city": "Presov",
      "country": "Slovakia",
      "url": "https://next-fight.com/en/event/real-fight-arena-36-rfa-36"
-    },
-    {
-     "id": "cage-warriors-2026-11-28",
-     "category": "mma",
-     "org": "Cage Warriors",
-     "title": "Cage Warriors 215: Manchester: Davies vs. Vucenic",
-     "date": "2026-11-28",
-     "time": "19:00",
-     "headline": "Ieuan Davies vs. Jordan Vucenic (lehká váha, o titul)",
-     "venue": "BEC Arena",
-     "city": "Manchester",
-     "country": "Greater Manchester",
-     "url": "https://next-fight.com/en/event/cw-213-cage-warriors-213-manchester"
     },
     {
      "id": "cage-warriors-2026-11-29",
@@ -307,6 +294,59 @@ const AUTO_DATA = {
      "city": "Newcastle upon Tyne",
      "country": "Tyne and Wear",
      "url": "https://next-fight.com/en/event/cw-214-cage-warriors-214-newcastle"
+    },
+    {
+     "id": "cage-warriors-2027-02-27",
+     "category": "mma",
+     "org": "Cage Warriors",
+     "title": "Cage Warriors 217: Rome",
+     "date": "2027-02-27",
+     "city": "Rome",
+     "country": "Italy",
+     "url": "https://next-fight.com/en/event/cw-217-cage-warriors-217-rome"
+    },
+    {
+     "id": "cage-warriors-2027-03-06",
+     "category": "mma",
+     "org": "Cage Warriors",
+     "title": "Cage Warriors 218: Dublin",
+     "date": "2027-03-06",
+     "city": "Dublin",
+     "country": "Ireland",
+     "url": "https://next-fight.com/en/event/cw-218-cage-warriors-218-dublin"
+    },
+    {
+     "id": "cage-warriors-2027-03-12",
+     "category": "mma",
+     "org": "Cage Warriors",
+     "title": "Cage Warriors 219: Unplugged",
+     "date": "2027-03-12",
+     "venue": "Manchester",
+     "city": "Greater Manchester",
+     "country": "England",
+     "url": "https://next-fight.com/en/event/cw-219-cage-warriors-219-unplugged"
+    },
+    {
+     "id": "cage-warriors-2027-03-13",
+     "category": "mma",
+     "org": "Cage Warriors",
+     "title": "Cage Warriors 220: Manchester",
+     "date": "2027-03-13",
+     "venue": "Manchester",
+     "city": "Greater Manchester",
+     "country": "England",
+     "url": "https://next-fight.com/en/event/cw-220-cage-warriors-220-manchester"
+    },
+    {
+     "id": "cage-warriors-2027-03-19",
+     "category": "mma",
+     "org": "Cage Warriors",
+     "title": "Cage Warriors 221: London",
+     "date": "2027-03-19",
+     "venue": "London",
+     "city": "Greater London",
+     "country": "England",
+     "url": "https://next-fight.com/en/event/cw-221-cage-warriors-221-london"
     },
     {
      "id": "cage-warriors-2027-04-03",
@@ -362,6 +402,7 @@ const AUTO_DATA = {
      "org": "ONE",
      "title": "ONE 124: Tang vs. Baatarkhuu",
      "date": "2026-12-12",
+     "time": "06:30",
      "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul)",
      "venue": "Shanghai Indoor Stadium",
      "city": "Shanghai",
@@ -423,6 +464,7 @@ const AUTO_DATA = {
      "org": "We Love MMA",
      "title": "We Love MMA 92",
      "date": "2026-12-12",
+     "time": "16:00",
      "venue": "Uber Arena",
      "city": "Berlin",
      "country": "Germany",
@@ -462,25 +504,13 @@ const AUTO_DATA = {
      "city": "Ustka",
      "country": "Poland",
      "url": "https://next-fight.com/en/event/babilon-mma-62-kolecki-vs-dreczkowski"
-    },
-    {
-     "id": "pml-2026-11-28",
-     "category": "mma",
-     "org": "PML",
-     "title": "PML Professional Muaythai League 22",
-     "date": "2026-11-28",
-     "time": "15:00",
-     "venue": "Zimny Stadion",
-     "city": "Trencin",
-     "country": "Slovakia",
-     "url": "https://next-fight.com/en/event/pml-22-professional-muaythai-league-22"
     }
    ]
   },
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-11-28T12:38:38.390Z",
+   "updatedAt": "2026-11-29T12:52:55.610Z",
    "count": 160,
    "events": [
     {
@@ -680,33 +710,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560652",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Leeds United – Coventry City",
-     "date": "2026-11-28",
-     "time": "16:00",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560655",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Man United – Brentford",
-     "date": "2026-11-28",
-     "time": "16:00",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560653",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Ipswich Town – Aston Villa",
-     "date": "2026-11-28",
-     "time": "18:30",
-     "headline": "12. kolo"
     },
     {
      "id": "fd-560656",
@@ -979,6 +982,51 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 15. kolo"
     },
     {
+     "id": "fd-560682",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Sunderland – Nottingham",
+     "date": "2026-12-13",
+     "time": "15:00",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-560685",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Brighton Hove – Everton",
+     "date": "2026-12-13",
+     "time": "15:00",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-560688",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Arsenal – Bournemouth",
+     "date": "2026-12-13",
+     "time": "15:00",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-560687",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Coventry City – Aston Villa",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-560683",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Crystal Palace – Man United",
+     "date": "2026-12-13",
+     "time": "20:00",
+     "headline": "15. kolo"
+    },
+    {
      "id": "fd-560700",
      "category": "football",
      "org": "Premier League",
@@ -1139,42 +1187,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564760",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Betis – Rayo Vallecano",
-     "date": "2026-11-28",
-     "time": "14:00",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-564767",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Málaga – Athletic",
-     "date": "2026-11-28",
-     "time": "16:15",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-564759",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Elche – Atleti",
-     "date": "2026-11-28",
-     "time": "18:30",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-564762",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Madrid – Alavés",
-     "date": "2026-11-28",
-     "time": "21:00",
-     "headline": "14. kolo"
     },
     {
      "id": "fd-564761",
@@ -1384,6 +1396,42 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-564787",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Atleti – Valencia",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-564781",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Deportivo – Athletic",
+     "date": "2026-12-13",
+     "time": "16:15",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-564786",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Real Sociedad – Getafe",
+     "date": "2026-12-13",
+     "time": "18:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-564780",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Real Madrid – Osasuna",
+     "date": "2026-12-13",
+     "time": "21:00",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1398,51 +1446,6 @@ const AUTO_DATA = {
      "title": "Real Madrid – Barça",
      "date": "2027-05-09",
      "headline": "⭐ šlágr, 35. kolo"
-    },
-    {
-     "id": "fd-565866",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "1. FC Köln – Elversberg",
-     "date": "2026-11-28",
-     "time": "15:30",
-     "headline": "11. kolo"
-    },
-    {
-     "id": "fd-565867",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Mainz – Union Berlin",
-     "date": "2026-11-28",
-     "time": "15:30",
-     "headline": "11. kolo"
-    },
-    {
-     "id": "fd-565868",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "SC Paderborn – Schalke",
-     "date": "2026-11-28",
-     "time": "15:30",
-     "headline": "11. kolo"
-    },
-    {
-     "id": "fd-565874",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "HSV – Bayern",
-     "date": "2026-11-28",
-     "time": "15:30",
-     "headline": "11. kolo"
-    },
-    {
-     "id": "fd-565870",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Stuttgart – Frankfurt",
-     "date": "2026-11-28",
-     "time": "18:30",
-     "headline": "11. kolo"
     },
     {
      "id": "fd-565873",
@@ -1607,6 +1610,33 @@ const AUTO_DATA = {
      "headline": "13. kolo"
     },
     {
+     "id": "fd-565889",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Mainz – Freiburg",
+     "date": "2026-12-13",
+     "time": "15:30",
+     "headline": "13. kolo"
+    },
+    {
+     "id": "fd-565891",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Hoffenheim – Bayern",
+     "date": "2026-12-13",
+     "time": "17:30",
+     "headline": "13. kolo"
+    },
+    {
+     "id": "fd-565885",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Bremen – Leverkusen",
+     "date": "2026-12-13",
+     "time": "19:30",
+     "headline": "13. kolo"
+    },
+    {
      "id": "fd-565916",
      "category": "football",
      "org": "Bundesliga",
@@ -1638,33 +1668,6 @@ const AUTO_DATA = {
      "title": "Leverkusen – Bayern",
      "date": "2027-05-15",
      "headline": "⭐ šlágr, 33. kolo"
-    },
-    {
-     "id": "fd-558513",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Frosinone – Parma",
-     "date": "2026-11-28",
-     "time": "15:00",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-558514",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Torino – Lazio",
-     "date": "2026-11-28",
-     "time": "18:00",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-558518",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Inter – Genoa",
-     "date": "2026-11-28",
-     "time": "20:45",
-     "headline": "13. kolo"
     },
     {
      "id": "fd-558517",
@@ -1847,6 +1850,33 @@ const AUTO_DATA = {
      "headline": "15. kolo"
     },
     {
+     "id": "fd-558498",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Lazio – Roma",
+     "date": "2026-12-13",
+     "time": "12:30",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-558495",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Inter – Torino",
+     "date": "2026-12-13",
+     "time": "15:00",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-558493",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Parma – Fiorentina",
+     "date": "2026-12-13",
+     "time": "18:00",
+     "headline": "15. kolo"
+    },
+    {
      "id": "fd-558489",
      "category": "football",
      "org": "Serie A",
@@ -1917,21 +1947,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-11-28T12:38:38.390Z",
-   "count": 52,
+   "updatedAt": "2026-11-29T12:52:55.610Z",
+   "count": 51,
    "events": [
-    {
-     "id": "tm-Z698xZu0Z16vb7e8CF",
-     "category": "concert",
-     "org": "Separ",
-     "title": "SEPAR - 40 BDAY PARTY",
-     "date": "2026-11-28",
-     "time": "21:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/separ-40-bday-party-vstupenky/1604090388"
-    },
     {
      "id": "tm-Z698xZu0Z16v4Ekfoa",
      "category": "concert",
