@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-11-29T12:52:55.610Z",
+ "updatedAt": "2026-11-30T14:48:49.411Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-11-29T12:52:55.610Z",
+   "updatedAt": "2026-11-30T14:48:49.411Z",
    "count": 22,
    "events": [
     {
@@ -254,8 +254,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-11-29T12:52:55.610Z",
-   "count": 21,
+   "updatedAt": "2026-11-30T14:48:49.411Z",
+   "count": 20,
    "events": [
     {
      "id": "rfa-2026-12-11",
@@ -269,18 +269,6 @@ const AUTO_DATA = {
      "city": "Presov",
      "country": "Slovakia",
      "url": "https://next-fight.com/en/event/real-fight-arena-36-rfa-36"
-    },
-    {
-     "id": "cage-warriors-2026-11-29",
-     "category": "mma",
-     "org": "Cage Warriors",
-     "title": "Cage Warriors Amateur Academy 2",
-     "date": "2026-11-29",
-     "time": "15:00",
-     "venue": "BEC Arena",
-     "city": "Manchester",
-     "country": "Greater Manchester",
-     "url": "https://next-fight.com/en/event/cage-warriors-amateur-academy-2"
     },
     {
      "id": "cage-warriors-2026-12-05",
@@ -376,9 +364,10 @@ const AUTO_DATA = {
      "id": "one-2026-12-04",
      "category": "mma",
      "org": "ONE",
-     "title": "One Friday Fights 181",
+     "title": "One Friday Fights 181: Axelsson vs. Khubezhov",
      "date": "2026-12-04",
      "time": "11:30",
+     "headline": "Oliver Axelsson vs. Eduard Khubezhov (lehká váha)",
      "venue": "Lumpinee Boxing Stadium",
      "city": "Bangkok",
      "country": "Thailand",
@@ -388,26 +377,14 @@ const AUTO_DATA = {
      "id": "one-2026-12-11",
      "category": "mma",
      "org": "ONE",
-     "title": "One Friday Fights 182",
+     "title": "One Friday Fights 182: Tang vs. Baatarkhuu",
      "date": "2026-12-11",
      "time": "11:30",
+     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul)",
      "venue": "Lumpinee Boxing Stadium",
      "city": "Bangkok",
      "country": "Thailand",
      "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-182"
-    },
-    {
-     "id": "one-2026-12-12",
-     "category": "mma",
-     "org": "ONE",
-     "title": "ONE 124: Tang vs. Baatarkhuu",
-     "date": "2026-12-12",
-     "time": "06:30",
-     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul)",
-     "venue": "Shanghai Indoor Stadium",
-     "city": "Shanghai",
-     "country": "China",
-     "url": "https://next-fight.com/en/event/one-championship-one-124"
     },
     {
      "id": "one-2026-12-18",
@@ -445,6 +422,18 @@ const AUTO_DATA = {
      "city": "Bangkok",
      "country": "Thailand",
      "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-185"
+    },
+    {
+     "id": "one-2026-12-12",
+     "category": "mma",
+     "org": "ONE",
+     "title": "ONE 124: Tang vs. Baatarkhuu",
+     "date": "2026-12-12",
+     "time": "06:30",
+     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul)",
+     "city": "Doha",
+     "country": "Qatar",
+     "url": "https://next-fight.com/en/event/one-championship-one-124"
     },
     {
      "id": "rizin-2026-12-31",
@@ -510,8 +499,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-11-29T12:52:55.610Z",
-   "count": 160,
+   "updatedAt": "2026-11-30T14:48:49.411Z",
+   "count": 147,
    "events": [
     {
      "id": "fd-575413",
@@ -710,60 +699,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560656",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Everton – Liverpool",
-     "date": "2026-11-29",
-     "time": "13:00",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560657",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Fulham – Bournemouth",
-     "date": "2026-11-29",
-     "time": "15:05",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560659",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Brighton Hove – Newcastle",
-     "date": "2026-11-29",
-     "time": "15:05",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560660",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Sunderland – Tottenham",
-     "date": "2026-11-29",
-     "time": "15:05",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560661",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Crystal Palace – Hull City",
-     "date": "2026-11-29",
-     "time": "15:05",
-     "headline": "12. kolo"
-    },
-    {
-     "id": "fd-560654",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Arsenal – Man City",
-     "date": "2026-11-29",
-     "time": "17:30",
-     "headline": "⭐ šlágr, 12. kolo"
     },
     {
      "id": "fd-560668",
@@ -1027,6 +962,15 @@ const AUTO_DATA = {
      "headline": "15. kolo"
     },
     {
+     "id": "fd-560684",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Hull City – Tottenham",
+     "date": "2026-12-14",
+     "time": "21:00",
+     "headline": "15. kolo"
+    },
+    {
      "id": "fd-560700",
      "category": "football",
      "org": "Premier League",
@@ -1187,42 +1131,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564761",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Valencia – Osasuna",
-     "date": "2026-11-29",
-     "time": "14:00",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-564766",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Deportivo – Barça",
-     "date": "2026-11-29",
-     "time": "16:15",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-564758",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Celta – Villarreal",
-     "date": "2026-11-29",
-     "time": "18:30",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-564764",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Sociedad – Sevilla FC",
-     "date": "2026-11-29",
-     "time": "21:00",
-     "headline": "14. kolo"
     },
     {
      "id": "fd-564763",
@@ -1432,6 +1340,15 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-564778",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Espanyol – Celta",
+     "date": "2026-12-14",
+     "time": "21:00",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1446,33 +1363,6 @@ const AUTO_DATA = {
      "title": "Real Madrid – Barça",
      "date": "2027-05-09",
      "headline": "⭐ šlágr, 35. kolo"
-    },
-    {
-     "id": "fd-565873",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Freiburg – RB Leipzig",
-     "date": "2026-11-29",
-     "time": "15:30",
-     "headline": "11. kolo"
-    },
-    {
-     "id": "fd-565871",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Hoffenheim – Augsburg",
-     "date": "2026-11-29",
-     "time": "17:30",
-     "headline": "11. kolo"
-    },
-    {
-     "id": "fd-565872",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Dortmund – Leverkusen",
-     "date": "2026-11-29",
-     "time": "19:30",
-     "headline": "⭐ šlágr, 11. kolo"
     },
     {
      "id": "fd-565882",
@@ -1670,42 +1560,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 33. kolo"
     },
     {
-     "id": "fd-558517",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Udinese – Fiorentina",
-     "date": "2026-11-29",
-     "time": "12:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-558509",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Sassuolo – Napoli",
-     "date": "2026-11-29",
-     "time": "15:00",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-558512",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Roma – Monza",
-     "date": "2026-11-29",
-     "time": "18:00",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-558511",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Como 1907 – Juventus",
-     "date": "2026-11-29",
-     "time": "20:45",
-     "headline": "13. kolo"
-    },
-    {
      "id": "fd-558516",
      "category": "football",
      "org": "Serie A",
@@ -1886,6 +1740,24 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 15. kolo"
     },
     {
+     "id": "fd-558497",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Atalanta – Genoa",
+     "date": "2026-12-14",
+     "time": "18:30",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-558496",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Juventus – Monza",
+     "date": "2026-12-14",
+     "time": "20:45",
+     "headline": "15. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1947,7 +1819,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-11-29T12:52:55.610Z",
+   "updatedAt": "2026-11-30T14:48:49.411Z",
    "count": 51,
    "events": [
     {
