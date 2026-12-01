@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-11-30T14:48:49.411Z",
+ "updatedAt": "2026-12-01T22:09:50.562Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-11-30T14:48:49.411Z",
+   "updatedAt": "2026-12-01T22:09:50.562Z",
    "count": 22,
    "events": [
     {
@@ -254,7 +254,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-11-30T14:48:49.411Z",
+   "updatedAt": "2026-12-01T22:09:50.562Z",
    "count": 20,
    "events": [
     {
@@ -499,8 +499,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-11-30T14:48:49.411Z",
-   "count": 147,
+   "updatedAt": "2026-12-01T22:09:50.562Z",
+   "count": 143,
    "events": [
     {
      "id": "fd-575413",
@@ -699,15 +699,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560668",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Coventry City – Ipswich Town",
-     "date": "2026-12-01",
-     "time": "21:00",
-     "headline": "13. kolo"
     },
     {
      "id": "fd-560663",
@@ -1133,15 +1124,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 37. kolo"
     },
     {
-     "id": "fd-564763",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Espanyol – Getafe",
-     "date": "2026-11-30",
-     "time": "21:00",
-     "headline": "14. kolo"
-    },
-    {
      "id": "fd-564855",
      "category": "football",
      "org": "La Liga",
@@ -1560,24 +1542,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 33. kolo"
     },
     {
-     "id": "fd-558516",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Lecce – Atalanta",
-     "date": "2026-11-30",
-     "time": "18:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-558510",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Cagliari – Milan",
-     "date": "2026-11-30",
-     "time": "20:45",
-     "headline": "13. kolo"
-    },
-    {
      "id": "fd-558502",
      "category": "football",
      "org": "Serie A",
@@ -1819,8 +1783,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-11-30T14:48:49.411Z",
-   "count": 51,
+   "updatedAt": "2026-12-01T22:09:50.562Z",
+   "count": 54,
    "events": [
     {
      "id": "tm-Z698xZu0Z16v4Ekfoa",
@@ -2255,6 +2219,18 @@ const AUTO_DATA = {
      "url": "https://www.ticketmaster.cz/event/il-volo-vstupenky/508042298"
     },
     {
+     "id": "tm-Z698xZu0Z1kaYoK-A",
+     "category": "concert",
+     "org": "Dream Theater",
+     "title": "Dream Theater",
+     "date": "2027-10-27",
+     "time": "20:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/dream-theater-vstupenky/270453845"
+    },
+    {
      "id": "tm-Z698xZu0Z16vf3jKAN",
      "category": "concert",
      "org": "Powerwolf",
@@ -2300,6 +2276,18 @@ const AUTO_DATA = {
      "city": "Praha 9",
      "country": "Czech Republic",
      "url": "https://www.ticketmaster.cz/event/radio-kiss-millennium-explosion-vstupenky/1294938643"
+    },
+    {
+     "id": "tm-Z698xZu0Z16vJ7QoCo",
+     "category": "concert",
+     "org": "PTK",
+     "title": "PTK",
+     "date": "2027-12-01",
+     "time": "20:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/ptk-vstupenky/1984691391"
     },
     {
      "id": "tm-Z698xZ5rZ1kaNASqI",
@@ -2360,6 +2348,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/sombr-you-are-the-reason-tour-wien-tickets/1227066602"
+    },
+    {
+     "id": "tm-Z698xZ5rZ1kfvuUba",
+     "category": "concert",
+     "org": "Bon Jovi",
+     "title": "Bon Jovi: Forever Tour",
+     "date": "2027-06-11",
+     "time": "19:00",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609"
     },
     {
      "id": "tm-Z698xZ5rZ1k0EFdvI",
