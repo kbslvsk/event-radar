@@ -1,13 +1,24 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-01T22:09:50.562Z",
+ "updatedAt": "2026-12-03T03:22:31.422Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-01T22:09:50.562Z",
-   "count": 22,
+   "updatedAt": "2026-12-03T03:22:31.422Z",
+   "count": 23,
    "events": [
+    {
+     "id": "ufc-2027-03-06",
+     "category": "mma",
+     "org": "UFC",
+     "title": "UFC Fight Night 300",
+     "date": "2027-03-06",
+     "venue": "Meta Apex",
+     "city": "Las Vegas, Nevada",
+     "country": "U.S.",
+     "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
+    },
     {
      "id": "ufc-2027-02-20",
      "category": "mma",
@@ -89,7 +100,7 @@ const AUTO_DATA = {
      "id": "ufc-2026-12-05",
      "category": "mma",
      "org": "UFC",
-     "title": "UFC Fight Night: Adesanya vs. Magomedov",
+     "title": "UFC Fight Night 295",
      "date": "2026-12-05",
      "venue": "anb Arena",
      "city": "Riyadh",
@@ -254,8 +265,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-01T22:09:50.562Z",
-   "count": 20,
+   "updatedAt": "2026-12-03T03:22:31.422Z",
+   "count": 19,
    "events": [
     {
      "id": "rfa-2026-12-11",
@@ -346,19 +357,6 @@ const AUTO_DATA = {
      "city": "Andalusia",
      "country": "Spain",
      "url": "https://next-fight.com/en/event/cw-cage-warriors-seville"
-    },
-    {
-     "id": "one-2026-12-02",
-     "category": "mma",
-     "org": "ONE",
-     "title": "ONE Samurai 6: Minowa vs. Dourado",
-     "date": "2026-12-02",
-     "time": "06:30",
-     "headline": "Koha Minowa vs. Fabio Henrique Dourado (muší váha)",
-     "venue": "Yokohama Buntai",
-     "city": "Yokohama",
-     "country": "Kanagawa",
-     "url": "https://next-fight.com/en/event/one-championship-one-samurai-6"
     },
     {
      "id": "one-2026-12-04",
@@ -499,8 +497,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-01T22:09:50.562Z",
-   "count": 143,
+   "updatedAt": "2026-12-03T03:22:31.422Z",
+   "count": 133,
    "events": [
     {
      "id": "fd-575413",
@@ -699,78 +697,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560663",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Liverpool – Sunderland",
-     "date": "2026-12-02",
-     "time": "20:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560664",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Hull City – Nottingham",
-     "date": "2026-12-02",
-     "time": "20:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560665",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Chelsea – Crystal Palace",
-     "date": "2026-12-02",
-     "time": "20:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560669",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Man City – Leeds United",
-     "date": "2026-12-02",
-     "time": "20:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560666",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Aston Villa – Everton",
-     "date": "2026-12-02",
-     "time": "21:15",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560667",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Brentford – Arsenal",
-     "date": "2026-12-02",
-     "time": "21:15",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560670",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Newcastle – Man United",
-     "date": "2026-12-02",
-     "time": "21:15",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-560671",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Bournemouth – Brighton Hove",
-     "date": "2026-12-02",
-     "time": "21:15",
-     "headline": "13. kolo"
     },
     {
      "id": "fd-560662",
@@ -1122,24 +1048,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564855",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Sociedad – Real Madrid",
-     "date": "2026-12-02",
-     "time": "19:00",
-     "headline": "23. kolo"
-    },
-    {
-     "id": "fd-564857",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Barça – Atleti",
-     "date": "2026-12-02",
-     "time": "21:30",
-     "headline": "⭐ šlágr, 23. kolo"
     },
     {
      "id": "fd-564770",
@@ -1783,8 +1691,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-01T22:09:50.562Z",
-   "count": 54,
+   "updatedAt": "2026-12-03T03:22:31.422Z",
+   "count": 55,
    "events": [
     {
      "id": "tm-Z698xZu0Z16v4Ekfoa",
@@ -2288,6 +2196,18 @@ const AUTO_DATA = {
      "city": "Praha 9",
      "country": "Czech Republic",
      "url": "https://www.ticketmaster.cz/event/ptk-vstupenky/1984691391"
+    },
+    {
+     "id": "tm-Z698xZu0Z16v3k-I4k",
+     "category": "concert",
+     "org": "PTK",
+     "title": "PTK",
+     "date": "2027-12-02",
+     "time": "20:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/ptk-vstupenky/1486868546"
     },
     {
      "id": "tm-Z698xZ5rZ1kaNASqI",
