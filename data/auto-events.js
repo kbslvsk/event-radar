@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-03T03:22:31.422Z",
+ "updatedAt": "2026-12-04T04:56:01.953Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-03T03:22:31.422Z",
+   "updatedAt": "2026-12-04T04:56:01.953Z",
    "count": 23,
    "events": [
     {
@@ -100,7 +100,7 @@ const AUTO_DATA = {
      "id": "ufc-2026-12-05",
      "category": "mma",
      "org": "UFC",
-     "title": "UFC Fight Night 295",
+     "title": "UFC Fight Night: Adesanya vs. Kopylov",
      "date": "2026-12-05",
      "venue": "anb Arena",
      "city": "Riyadh",
@@ -265,8 +265,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-03T03:22:31.422Z",
-   "count": 19,
+   "updatedAt": "2026-12-04T04:56:01.953Z",
+   "count": 20,
    "events": [
     {
      "id": "rfa-2026-12-11",
@@ -422,6 +422,18 @@ const AUTO_DATA = {
      "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-185"
     },
     {
+     "id": "one-2027-01-16",
+     "category": "mma",
+     "org": "ONE",
+     "title": "ONE Samurai 7: Kholmirzaev vs. Wakamatsu",
+     "date": "2027-01-16",
+     "headline": "Avazbek Kholmirzaev vs. Yuya Wakamatsu (bantamová váha, o titul)",
+     "venue": "Ebara Wave Arena Ota",
+     "city": "Ota",
+     "country": "Tokyo",
+     "url": "https://next-fight.com/en/event/one-championship-one-samurai-7"
+    },
+    {
      "id": "one-2026-12-12",
      "category": "mma",
      "org": "ONE",
@@ -497,8 +509,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-03T03:22:31.422Z",
-   "count": 133,
+   "updatedAt": "2026-12-04T04:56:01.953Z",
+   "count": 135,
    "events": [
     {
      "id": "fd-575413",
@@ -697,15 +709,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560662",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Tottenham – Fulham",
-     "date": "2026-12-03",
-     "time": "21:00",
-     "headline": "13. kolo"
     },
     {
      "id": "fd-560676",
@@ -1417,6 +1420,15 @@ const AUTO_DATA = {
      "headline": "13. kolo"
     },
     {
+     "id": "fd-565894",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Bayern – Bremen",
+     "date": "2026-12-18",
+     "time": "20:30",
+     "headline": "14. kolo"
+    },
+    {
      "id": "fd-565916",
      "category": "football",
      "org": "Bundesliga",
@@ -1630,6 +1642,24 @@ const AUTO_DATA = {
      "headline": "15. kolo"
     },
     {
+     "id": "fd-558482",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Frosinone – Lazio",
+     "date": "2026-12-18",
+     "time": "18:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-558486",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Lecce – Inter",
+     "date": "2026-12-18",
+     "time": "20:45",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1691,8 +1721,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-03T03:22:31.422Z",
-   "count": 55,
+   "updatedAt": "2026-12-04T04:56:01.953Z",
+   "count": 57,
    "events": [
     {
      "id": "tm-Z698xZu0Z16v4Ekfoa",
@@ -2210,6 +2240,18 @@ const AUTO_DATA = {
      "url": "https://www.ticketmaster.cz/event/ptk-vstupenky/1486868546"
     },
     {
+     "id": "tm-Z698xZu0Z1koVO_FK",
+     "category": "concert",
+     "org": "PTK",
+     "title": "PTK",
+     "date": "2027-12-03",
+     "time": "19:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/ptk-vstupenky/474819213"
+    },
+    {
      "id": "tm-Z698xZ5rZ1kaNASqI",
      "category": "concert",
      "org": "Xavier Naidoo",
@@ -2328,6 +2370,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/stray-kids-world-tour-run-it-vienna-tickets/1808951782"
+    },
+    {
+     "id": "tm-Z698xZ5rZ1kuwOy4-",
+     "category": "concert",
+     "org": "Bruno Mars",
+     "title": "Bruno Mars - The Romantic Tour",
+     "date": "2027-07-27",
+     "time": "19:00",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/372839561"
     },
     {
      "id": "tm-Z698xZ5rZa7YE",
