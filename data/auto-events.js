@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-04T04:56:01.953Z",
+ "updatedAt": "2026-12-05T12:51:17.544Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-04T04:56:01.953Z",
+   "updatedAt": "2026-12-05T12:51:17.544Z",
    "count": 23,
    "events": [
     {
@@ -265,8 +265,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-04T04:56:01.953Z",
-   "count": 20,
+   "updatedAt": "2026-12-05T12:51:17.544Z",
+   "count": 19,
    "events": [
     {
      "id": "rfa-2026-12-11",
@@ -357,19 +357,6 @@ const AUTO_DATA = {
      "city": "Andalusia",
      "country": "Spain",
      "url": "https://next-fight.com/en/event/cw-cage-warriors-seville"
-    },
-    {
-     "id": "one-2026-12-04",
-     "category": "mma",
-     "org": "ONE",
-     "title": "One Friday Fights 181: Axelsson vs. Khubezhov",
-     "date": "2026-12-04",
-     "time": "11:30",
-     "headline": "Oliver Axelsson vs. Eduard Khubezhov (lehká váha)",
-     "venue": "Lumpinee Boxing Stadium",
-     "city": "Bangkok",
-     "country": "Thailand",
-     "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-181"
     },
     {
      "id": "one-2026-12-11",
@@ -509,8 +496,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-04T04:56:01.953Z",
-   "count": 135,
+   "updatedAt": "2026-12-05T12:51:17.544Z",
+   "count": 148,
    "events": [
     {
      "id": "fd-575413",
@@ -891,6 +878,42 @@ const AUTO_DATA = {
      "headline": "15. kolo"
     },
     {
+     "id": "fd-560695",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Brentford – Newcastle",
+     "date": "2026-12-19",
+     "time": "13:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-560692",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Leeds United – Fulham",
+     "date": "2026-12-19",
+     "time": "16:00",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-560696",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Man City – Hull City",
+     "date": "2026-12-19",
+     "time": "16:00",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-560698",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Bournemouth – Coventry City",
+     "date": "2026-12-19",
+     "time": "16:00",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-560700",
      "category": "football",
      "org": "Premier League",
@@ -1051,15 +1074,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564770",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Alavés – Espanyol",
-     "date": "2026-12-04",
-     "time": "21:00",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-564772",
@@ -1242,6 +1256,42 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-564797",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Sevilla FC – Santander",
+     "date": "2026-12-19",
+     "time": "14:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-564791",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Valencia – Espanyol",
+     "date": "2026-12-19",
+     "time": "16:15",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-564792",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Osasuna – Villarreal",
+     "date": "2026-12-19",
+     "time": "18:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-564793",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Barça – Real Sociedad",
+     "date": "2026-12-19",
+     "time": "21:00",
+     "headline": "17. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1256,15 +1306,6 @@ const AUTO_DATA = {
      "title": "Real Madrid – Barça",
      "date": "2027-05-09",
      "headline": "⭐ šlágr, 35. kolo"
-    },
-    {
-     "id": "fd-565882",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Bayern – SC Paderborn",
-     "date": "2026-12-04",
-     "time": "20:30",
-     "headline": "12. kolo"
     },
     {
      "id": "fd-565875",
@@ -1429,6 +1470,51 @@ const AUTO_DATA = {
      "headline": "14. kolo"
     },
     {
+     "id": "fd-565895",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Elversberg – HSV",
+     "date": "2026-12-19",
+     "time": "15:30",
+     "headline": "14. kolo"
+    },
+    {
+     "id": "fd-565896",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Leverkusen – Frankfurt",
+     "date": "2026-12-19",
+     "time": "15:30",
+     "headline": "14. kolo"
+    },
+    {
+     "id": "fd-565899",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Mainz – 1. FC Köln",
+     "date": "2026-12-19",
+     "time": "15:30",
+     "headline": "14. kolo"
+    },
+    {
+     "id": "fd-565901",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Augsburg – SC Paderborn",
+     "date": "2026-12-19",
+     "time": "15:30",
+     "headline": "14. kolo"
+    },
+    {
+     "id": "fd-565898",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "RB Leipzig – Dortmund",
+     "date": "2026-12-19",
+     "time": "18:30",
+     "headline": "14. kolo"
+    },
+    {
      "id": "fd-565916",
      "category": "football",
      "org": "Bundesliga",
@@ -1460,15 +1546,6 @@ const AUTO_DATA = {
      "title": "Leverkusen – Bayern",
      "date": "2027-05-15",
      "headline": "⭐ šlágr, 33. kolo"
-    },
-    {
-     "id": "fd-558502",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Bologna – Roma",
-     "date": "2026-12-04",
-     "time": "20:45",
-     "headline": "14. kolo"
     },
     {
      "id": "fd-558507",
@@ -1660,6 +1737,33 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-558480",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Sassuolo – Parma",
+     "date": "2026-12-19",
+     "time": "15:00",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-558479",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Milan – Como 1907",
+     "date": "2026-12-19",
+     "time": "18:00",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-558481",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Roma – Juventus",
+     "date": "2026-12-19",
+     "time": "20:45",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1721,21 +1825,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-04T04:56:01.953Z",
+   "updatedAt": "2026-12-05T12:51:17.544Z",
    "count": 57,
    "events": [
-    {
-     "id": "tm-Z698xZu0Z16v4Ekfoa",
-     "category": "concert",
-     "org": "Calin & Viktor Sheen",
-     "title": "Calin & Viktor Sheen",
-     "date": "2026-12-04",
-     "time": "19:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/calin--viktor-sheen-vstupenky/1567194449"
-    },
     {
      "id": "tm-Z698xZu0Z1kGNZ4uO",
      "category": "concert",
@@ -2322,6 +2414,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/501376609"
+    },
+    {
+     "id": "tm-Z698xZ5rZ1kQb7-ZK",
+     "category": "concert",
+     "org": "Bon Jovi",
+     "title": "Bon Jovi: Forever Tour",
+     "date": "2027-06-13",
+     "time": "19:00",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/bon-jovi-forever-tour-tickets/698121013"
     },
     {
      "id": "tm-Z698xZ5rZ1k0EFdvI",
