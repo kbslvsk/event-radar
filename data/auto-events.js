@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-07T14:34:07.387Z",
+ "updatedAt": "2026-12-08T15:06:51.689Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-07T14:34:07.387Z",
+   "updatedAt": "2026-12-08T15:06:51.689Z",
    "count": 22,
    "events": [
     {
@@ -155,7 +155,7 @@ const AUTO_DATA = {
      "id": "oktagon-2027-03-06",
      "category": "mma",
      "org": "OKTAGON",
-     "title": "Oktagon 104: Ostrava",
+     "title": "Oktagon 104: Fleury vs. Todev 2",
      "date": "2027-03-06",
      "venue": "Mustang Aréna",
      "city": "Ostrava",
@@ -254,7 +254,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-07T14:34:07.387Z",
+   "updatedAt": "2026-12-08T15:06:51.689Z",
    "count": 17,
    "events": [
     {
@@ -459,8 +459,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-07T14:34:07.387Z",
-   "count": 133,
+   "updatedAt": "2026-12-08T15:06:51.689Z",
+   "count": 130,
    "events": [
     {
      "id": "fd-575413",
@@ -985,15 +985,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 37. kolo"
     },
     {
-     "id": "fd-564769",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Sevilla FC – Málaga",
-     "date": "2026-12-07",
-     "time": "21:00",
-     "headline": "15. kolo"
-    },
-    {
      "id": "fd-564698",
      "category": "football",
      "org": "La Liga",
@@ -1394,24 +1385,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 33. kolo"
     },
     {
-     "id": "fd-558506",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Venezia FC – Sassuolo",
-     "date": "2026-12-07",
-     "time": "18:30",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-558503",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Fiorentina – Cagliari",
-     "date": "2026-12-07",
-     "time": "20:45",
-     "headline": "14. kolo"
-    },
-    {
      "id": "fd-558491",
      "category": "football",
      "org": "Serie A",
@@ -1653,7 +1626,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-07T14:34:07.387Z",
+   "updatedAt": "2026-12-08T15:06:51.689Z",
    "count": 55,
    "events": [
     {
