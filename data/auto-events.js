@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-08T15:06:51.689Z",
+ "updatedAt": "2026-12-09T17:34:09.695Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-08T15:06:51.689Z",
+   "updatedAt": "2026-12-09T17:34:09.695Z",
    "count": 22,
    "events": [
     {
@@ -254,7 +254,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-08T15:06:51.689Z",
+   "updatedAt": "2026-12-09T17:34:09.695Z",
    "count": 17,
    "events": [
     {
@@ -286,6 +286,7 @@ const AUTO_DATA = {
      "org": "Cage Warriors",
      "title": "Cage Warriors 218: Dublin",
      "date": "2027-03-06",
+     "venue": "RDS Arena",
      "city": "Dublin",
      "country": "Ireland",
      "url": "https://next-fight.com/en/event/cw-218-cage-warriors-218-dublin"
@@ -307,9 +308,9 @@ const AUTO_DATA = {
      "org": "Cage Warriors",
      "title": "Cage Warriors 220: Manchester",
      "date": "2027-03-13",
-     "venue": "Manchester",
-     "city": "Greater Manchester",
-     "country": "England",
+     "venue": "BEC Arena",
+     "city": "Manchester",
+     "country": "Greater Manchester",
      "url": "https://next-fight.com/en/event/cw-220-cage-warriors-220-manchester"
     },
     {
@@ -459,90 +460,9 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-08T15:06:51.689Z",
-   "count": 130,
+   "updatedAt": "2026-12-09T17:34:09.695Z",
+   "count": 121,
    "events": [
-    {
-     "id": "fd-575413",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Villarreal – Sabah FK",
-     "date": "2026-12-08",
-     "time": "18:45",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575414",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Viking – Feyenoord",
-     "date": "2026-12-08",
-     "time": "18:45",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575415",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Barça – Man City",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "⭐ šlágr, ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575416",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Aston Villa – PSG",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575417",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Bayern – Slavia Praha",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575418",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Napoli – Club Brugge",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575419",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Roma – Sporting CP",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575420",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Man United – RB Leipzig",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575421",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "PAE AEK – Galatasaray",
-     "date": "2026-12-08",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
     {
      "id": "fd-575422",
      "category": "football",
@@ -1626,7 +1546,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-08T15:06:51.689Z",
+   "updatedAt": "2026-12-09T17:34:09.695Z",
    "count": 55,
    "events": [
     {
