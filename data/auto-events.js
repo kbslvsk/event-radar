@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-09T17:34:09.695Z",
+ "updatedAt": "2026-12-10T19:09:02.808Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-09T17:34:09.695Z",
+   "updatedAt": "2026-12-10T19:09:02.808Z",
    "count": 22,
    "events": [
     {
@@ -254,7 +254,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-09T17:34:09.695Z",
+   "updatedAt": "2026-12-10T19:09:02.808Z",
    "count": 17,
    "events": [
     {
@@ -460,90 +460,9 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-09T17:34:09.695Z",
-   "count": 121,
+   "updatedAt": "2026-12-10T19:09:02.808Z",
+   "count": 111,
    "events": [
-    {
-     "id": "fd-575422",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Real Betis – Como 1907",
-     "date": "2026-12-09",
-     "time": "18:45",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575423",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Sl. Bratislava – Shaktar",
-     "date": "2026-12-09",
-     "time": "18:45",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575280",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Arsenal – Real Madrid",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "⭐ šlágr, ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575286",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Dortmund – Inter",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "⭐ šlágr, ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575290",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "PSV – Atleti",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575295",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Liverpool – Porto",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575315",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "RC Lens – Bodø/Glimt",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575317",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "LASK – Fenerbahçe",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
-    {
-     "id": "fd-575322",
-     "category": "football",
-     "org": "Liga mistrů",
-     "title": "Stuttgart – Lille",
-     "date": "2026-12-09",
-     "time": "21:00",
-     "headline": "ligová fáze, 6. kolo"
-    },
     {
      "id": "fd-575285",
      "category": "football",
@@ -903,15 +822,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564698",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Rayo Vallecano – Athletic",
-     "date": "2026-12-09",
-     "time": "20:00",
-     "headline": "8. kolo"
     },
     {
      "id": "fd-564783",
@@ -1546,21 +1456,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-09T17:34:09.695Z",
-   "count": 55,
+   "updatedAt": "2026-12-10T19:09:02.808Z",
+   "count": 56,
    "events": [
-    {
-     "id": "tm-Z698xZu0Z16vPvaaAv",
-     "category": "concert",
-     "org": "Superstar",
-     "title": "SuperStar SuperFinale",
-     "date": "2026-12-09",
-     "time": "20:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/superstar-superfinale-vstupenky/1941249141"
-    },
     {
      "id": "tm-Z698xZu0ZaGRo",
      "category": "concert",
@@ -2041,6 +1939,18 @@ const AUTO_DATA = {
      "url": "https://www.ticketmaster.cz/event/ptk-vstupenky/474819213"
     },
     {
+     "id": "tm-Z698xZu0Z16vutb8Gv",
+     "category": "concert",
+     "org": "Olympic",
+     "title": "Olympic 65 let - poslední halové turné",
+     "date": "2027-12-04",
+     "time": "19:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/olympic-65-let-posledni-halove-turne-vstupenky/1369610301"
+    },
+    {
      "id": "tm-Z698xZ5rZ1kaNASqI",
      "category": "concert",
      "org": "Xavier Naidoo",
@@ -2183,6 +2093,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/372839561"
+    },
+    {
+     "id": "tm-Z698xZ5rZ16vvV4Zj6",
+     "category": "concert",
+     "org": "Bruno Mars",
+     "title": "Bruno Mars - The Romantic Tour",
+     "date": "2027-07-28",
+     "time": "19:00",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707"
     },
     {
      "id": "tm-Z698xZ5rZa7YE",
