@@ -1,12 +1,12 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-10T19:09:02.808Z",
+ "updatedAt": "2026-12-11T20:23:21.458Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-10T19:09:02.808Z",
-   "count": 22,
+   "updatedAt": "2026-12-11T20:23:21.458Z",
+   "count": 24,
    "events": [
     {
      "id": "ufc-2027-03-06",
@@ -185,6 +185,28 @@ const AUTO_DATA = {
      "url": "https://en.wikipedia.org/wiki/2027_in_Oktagon_MMA"
     },
     {
+     "id": "oktagon-2027-06-19",
+     "category": "mma",
+     "org": "OKTAGON",
+     "title": "Oktagon 109",
+     "date": "2027-06-19",
+     "venue": "T Arena",
+     "city": "Brno",
+     "country": "Czech Republic",
+     "url": "https://en.wikipedia.org/wiki/2027_in_Oktagon_MMA"
+    },
+    {
+     "id": "oktagon-2027-07-24",
+     "category": "mma",
+     "org": "OKTAGON",
+     "title": "Oktagon: Berlin 2027",
+     "date": "2027-07-24",
+     "venue": "Uber Arena",
+     "city": "Berlin",
+     "country": "Germany",
+     "url": "https://en.wikipedia.org/wiki/2027_in_Oktagon_MMA"
+    },
+    {
      "id": "ksw-2026-12-19",
      "category": "mma",
      "org": "KSW",
@@ -254,7 +276,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-10T19:09:02.808Z",
+   "updatedAt": "2026-12-11T20:23:21.458Z",
    "count": 17,
    "events": [
     {
@@ -342,7 +364,7 @@ const AUTO_DATA = {
      "title": "One Friday Fights 182: Tang vs. Baatarkhuu",
      "date": "2026-12-11",
      "time": "11:30",
-     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul)",
+     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul → Kai Tang (Decision (Unanimous) R5))",
      "venue": "Lumpinee Boxing Stadium",
      "city": "Bangkok",
      "country": "Thailand",
@@ -460,7 +482,7 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-10T19:09:02.808Z",
+   "updatedAt": "2026-12-11T20:23:21.458Z",
    "count": 111,
    "events": [
     {
@@ -1456,8 +1478,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-10T19:09:02.808Z",
-   "count": 56,
+   "updatedAt": "2026-12-11T20:23:21.458Z",
+   "count": 57,
    "events": [
     {
      "id": "tm-Z698xZu0ZaGRo",
@@ -1949,6 +1971,18 @@ const AUTO_DATA = {
      "city": "Praha 9",
      "country": "Czech Republic",
      "url": "https://www.ticketmaster.cz/event/olympic-65-let-posledni-halove-turne-vstupenky/1369610301"
+    },
+    {
+     "id": "tm-Z698xZu0Z16vA7fJ18",
+     "category": "concert",
+     "org": "Team",
+     "title": "HABERA & TEAM - PRVÉ POSLEDNÉ TOUR 2027",
+     "date": "2027-12-11",
+     "time": "19:30",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/habera--team-prve-posledne-tour-2027-vstupenky/1144526290"
     },
     {
      "id": "tm-Z698xZ5rZ1kaNASqI",
