@@ -1,12 +1,12 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-11T20:23:21.458Z",
+ "updatedAt": "2026-12-12T19:12:08.245Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-11T20:23:21.458Z",
-   "count": 24,
+   "updatedAt": "2026-12-12T19:12:08.245Z",
+   "count": 23,
    "events": [
     {
      "id": "ufc-2027-03-06",
@@ -239,17 +239,6 @@ const AUTO_DATA = {
      "url": "https://en.wikipedia.org/wiki/2027_in_Konfrontacja_Sztuk_Walki"
     },
     {
-     "id": "pfl-2026-12-11",
-     "category": "mma",
-     "org": "PFL",
-     "title": "PFL MENA 12: MMA's Most Wanted",
-     "date": "2026-12-11",
-     "venue": "Dhahran Expo",
-     "city": "Khobar",
-     "country": "Saudi Arabia",
-     "url": "https://en.wikipedia.org/wiki/2026_in_Professional_Fighters_League"
-    },
-    {
      "id": "pfl-2026-12-12",
      "category": "mma",
      "org": "PFL",
@@ -276,22 +265,9 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-11T20:23:21.458Z",
-   "count": 17,
+   "updatedAt": "2026-12-12T19:12:08.245Z",
+   "count": 15,
    "events": [
-    {
-     "id": "rfa-2026-12-11",
-     "category": "mma",
-     "org": "RFA",
-     "title": "RFA 36: Kristofic vs. Naruszczka",
-     "date": "2026-12-11",
-     "time": "15:30",
-     "headline": "Samuel Kristofic vs. Marcin Naruszczka (smluvní váha 192 lb)",
-     "venue": "Tatran Handball arena",
-     "city": "Presov",
-     "country": "Slovakia",
-     "url": "https://next-fight.com/en/event/real-fight-arena-36-rfa-36"
-    },
     {
      "id": "cage-warriors-2027-02-27",
      "category": "mma",
@@ -356,19 +332,6 @@ const AUTO_DATA = {
      "city": "Andalusia",
      "country": "Spain",
      "url": "https://next-fight.com/en/event/cw-cage-warriors-seville"
-    },
-    {
-     "id": "one-2026-12-11",
-     "category": "mma",
-     "org": "ONE",
-     "title": "One Friday Fights 182: Tang vs. Baatarkhuu",
-     "date": "2026-12-11",
-     "time": "11:30",
-     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul → Kai Tang (Decision (Unanimous) R5))",
-     "venue": "Lumpinee Boxing Stadium",
-     "city": "Bangkok",
-     "country": "Thailand",
-     "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-182"
     },
     {
      "id": "one-2026-12-18",
@@ -482,8 +445,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-11T20:23:21.458Z",
-   "count": 111,
+   "updatedAt": "2026-12-12T19:12:08.245Z",
+   "count": 104,
    "events": [
     {
      "id": "fd-575285",
@@ -520,33 +483,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560686",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Ipswich Town – Newcastle",
-     "date": "2026-12-12",
-     "time": "16:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-560690",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Liverpool – Leeds United",
-     "date": "2026-12-12",
-     "time": "16:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-560691",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Fulham – Brentford",
-     "date": "2026-12-12",
-     "time": "16:00",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-560689",
@@ -702,6 +638,69 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-560702",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Aston Villa – Leeds United",
+     "date": "2026-12-26",
+     "time": "13:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560705",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Everton – Sunderland",
+     "date": "2026-12-26",
+     "time": "16:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560708",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Fulham – Brighton Hove",
+     "date": "2026-12-26",
+     "time": "16:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560709",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Tottenham – Bournemouth",
+     "date": "2026-12-26",
+     "time": "16:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560711",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Ipswich Town – Brentford",
+     "date": "2026-12-26",
+     "time": "16:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560710",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Hull City – Liverpool",
+     "date": "2026-12-26",
+     "time": "18:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560707",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Newcastle – Man City",
+     "date": "2026-12-26",
+     "time": "21:00",
+     "headline": "17. kolo"
+    },
+    {
      "id": "fd-560731",
      "category": "football",
      "org": "Premier League",
@@ -844,33 +843,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564783",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Elche – Sevilla FC",
-     "date": "2026-12-11",
-     "time": "21:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-564782",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Levante – Alavés",
-     "date": "2026-12-12",
-     "time": "14:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-564784",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Villarreal – Rayo Vallecano",
-     "date": "2026-12-12",
-     "time": "16:15",
-     "headline": "16. kolo"
     },
     {
      "id": "fd-564779",
@@ -1042,51 +1014,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 35. kolo"
     },
     {
-     "id": "fd-565888",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "HSV – Schalke",
-     "date": "2026-12-11",
-     "time": "20:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-565884",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "SC Paderborn – Elversberg",
-     "date": "2026-12-12",
-     "time": "15:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-565886",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Stuttgart – Union Berlin",
-     "date": "2026-12-12",
-     "time": "15:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-565887",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Dortmund – Augsburg",
-     "date": "2026-12-12",
-     "time": "15:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-565890",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "1. FC Köln – RB Leipzig",
-     "date": "2026-12-12",
-     "time": "15:30",
-     "headline": "13. kolo"
-    },
-    {
      "id": "fd-565892",
      "category": "football",
      "org": "Bundesliga",
@@ -1235,33 +1162,6 @@ const AUTO_DATA = {
      "title": "Leverkusen – Bayern",
      "date": "2027-05-15",
      "headline": "⭐ šlágr, 33. kolo"
-    },
-    {
-     "id": "fd-558491",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Udinese – Frosinone",
-     "date": "2026-12-11",
-     "time": "20:45",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-558494",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Cagliari – Venezia FC",
-     "date": "2026-12-12",
-     "time": "15:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-558492",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Lecce – Sassuolo",
-     "date": "2026-12-12",
-     "time": "18:00",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-558490",
@@ -1478,21 +1378,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-11T20:23:21.458Z",
+   "updatedAt": "2026-12-12T19:12:08.245Z",
    "count": 57,
    "events": [
-    {
-     "id": "tm-Z698xZu0ZaGRo",
-     "category": "concert",
-     "org": "NO NAME (SK)",
-     "title": "NO NAME 30",
-     "date": "2026-12-12",
-     "time": "20:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/no-name-30-vstupenky/52177"
-    },
     {
      "id": "tm-Z698xZu0Z16vu4-e_a",
      "category": "concert",
@@ -1983,6 +1871,18 @@ const AUTO_DATA = {
      "city": "Praha 9",
      "country": "Czech Republic",
      "url": "https://www.ticketmaster.cz/event/habera--team-prve-posledne-tour-2027-vstupenky/1144526290"
+    },
+    {
+     "id": "tm-Z698xZu0Z16vop_Nj9",
+     "category": "concert",
+     "org": "Till Lindemann",
+     "title": "TILL LINDEMANN",
+     "date": "2027-12-12",
+     "time": "20:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/till-lindemann-vstupenky/1456663717"
     },
     {
      "id": "tm-Z698xZ5rZ1kaNASqI",
