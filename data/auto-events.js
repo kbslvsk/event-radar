@@ -1,13 +1,24 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-12T19:12:08.245Z",
+ "updatedAt": "2026-12-13T18:45:06.843Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-12T19:12:08.245Z",
-   "count": 23,
+   "updatedAt": "2026-12-13T18:45:06.843Z",
+   "count": 22,
    "events": [
+    {
+     "id": "ufc-2027-03-27",
+     "category": "mma",
+     "org": "UFC",
+     "title": "UFC Fight Night 302",
+     "date": "2027-03-27",
+     "venue": "IG Arena",
+     "city": "Nagoya",
+     "country": "Japan",
+     "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
+    },
     {
      "id": "ufc-2027-03-06",
      "category": "mma",
@@ -34,7 +45,7 @@ const AUTO_DATA = {
      "id": "ufc-2027-02-20",
      "category": "mma",
      "org": "UFC",
-     "title": "UFC 337",
+     "title": "UFC 337: Strickland vs. Imavov 2",
      "date": "2027-02-20",
      "venue": "Kia Center",
      "city": "Orlando, Florida",
@@ -93,17 +104,6 @@ const AUTO_DATA = {
      "date": "2027-01-16",
      "venue": "American Airlines Center",
      "city": "Dallas, Texas",
-     "country": "U.S.",
-     "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
-    },
-    {
-     "id": "ufc-2026-12-12",
-     "category": "mma",
-     "org": "UFC",
-     "title": "UFC 335: Oliveira vs. Lopes",
-     "date": "2026-12-12",
-     "venue": "T-Mobile Arena",
-     "city": "Las Vegas, Nevada",
      "country": "U.S.",
      "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
     },
@@ -239,17 +239,6 @@ const AUTO_DATA = {
      "url": "https://en.wikipedia.org/wiki/2027_in_Konfrontacja_Sztuk_Walki"
     },
     {
-     "id": "pfl-2026-12-12",
-     "category": "mma",
-     "org": "PFL",
-     "title": "PFL Africa 4: Kigali",
-     "date": "2026-12-12",
-     "venue": "BK Arena",
-     "city": "Kigali",
-     "country": "Rwanda",
-     "url": "https://en.wikipedia.org/wiki/2026_in_Professional_Fighters_League"
-    },
-    {
      "id": "pfl-2026-12-19",
      "category": "mma",
      "org": "PFL",
@@ -265,8 +254,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-12T19:12:08.245Z",
-   "count": 15,
+   "updatedAt": "2026-12-13T18:45:06.843Z",
+   "count": 13,
    "events": [
     {
      "id": "cage-warriors-2027-02-27",
@@ -383,18 +372,6 @@ const AUTO_DATA = {
      "url": "https://next-fight.com/en/event/one-championship-one-samurai-7"
     },
     {
-     "id": "one-2026-12-12",
-     "category": "mma",
-     "org": "ONE",
-     "title": "ONE 124: Tang vs. Baatarkhuu",
-     "date": "2026-12-12",
-     "time": "06:30",
-     "headline": "Kai Tang vs. Enkh-Orgil Baatarkhuu (lehká váha, o titul)",
-     "city": "Doha",
-     "country": "Qatar",
-     "url": "https://next-fight.com/en/event/one-championship-one-124"
-    },
-    {
      "id": "rizin-2026-12-31",
      "category": "mma",
      "org": "RIZIN",
@@ -405,18 +382,6 @@ const AUTO_DATA = {
      "city": "Nagoya",
      "country": "Aichi",
      "url": "https://next-fight.com/en/event/rizin-ff-new-years-eve-event"
-    },
-    {
-     "id": "we-love-mma-2026-12-12",
-     "category": "mma",
-     "org": "We Love MMA",
-     "title": "We Love MMA 92",
-     "date": "2026-12-12",
-     "time": "16:00",
-     "venue": "Uber Arena",
-     "city": "Berlin",
-     "country": "Germany",
-     "url": "https://next-fight.com/en/event/wlmma-we-love-mma-92"
     },
     {
      "id": "we-love-mma-2027-02-13",
@@ -445,8 +410,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-12T19:12:08.245Z",
-   "count": 104,
+   "updatedAt": "2026-12-13T18:45:06.843Z",
+   "count": 96,
    "events": [
     {
      "id": "fd-575285",
@@ -483,15 +448,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560689",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Man City – Chelsea",
-     "date": "2026-12-12",
-     "time": "18:30",
-     "headline": "⭐ šlágr, 15. kolo"
     },
     {
      "id": "fd-560682",
@@ -701,6 +657,33 @@ const AUTO_DATA = {
      "headline": "17. kolo"
     },
     {
+     "id": "fd-560706",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Coventry City – Chelsea",
+     "date": "2026-12-27",
+     "time": "15:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560703",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Man United – Nottingham",
+     "date": "2026-12-27",
+     "time": "17:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-560704",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Crystal Palace – Arsenal",
+     "date": "2026-12-27",
+     "time": "20:00",
+     "headline": "17. kolo"
+    },
+    {
      "id": "fd-560731",
      "category": "football",
      "org": "Premier League",
@@ -845,42 +828,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 37. kolo"
     },
     {
-     "id": "fd-564779",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Málaga – Barça",
-     "date": "2026-12-12",
-     "time": "18:30",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-564785",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Betis – Santander",
-     "date": "2026-12-12",
-     "time": "21:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-564787",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Atleti – Valencia",
-     "date": "2026-12-13",
-     "time": "14:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-564781",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Deportivo – Athletic",
-     "date": "2026-12-13",
-     "time": "16:15",
-     "headline": "16. kolo"
-    },
-    {
      "id": "fd-564786",
      "category": "football",
      "org": "La Liga",
@@ -1014,33 +961,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 35. kolo"
     },
     {
-     "id": "fd-565892",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "M'gladbach – Frankfurt",
-     "date": "2026-12-12",
-     "time": "18:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-565889",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Mainz – Freiburg",
-     "date": "2026-12-13",
-     "time": "15:30",
-     "headline": "13. kolo"
-    },
-    {
-     "id": "fd-565891",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Hoffenheim – Bayern",
-     "date": "2026-12-13",
-     "time": "17:30",
-     "headline": "13. kolo"
-    },
-    {
      "id": "fd-565885",
      "category": "football",
      "org": "Bundesliga",
@@ -1162,33 +1082,6 @@ const AUTO_DATA = {
      "title": "Leverkusen – Bayern",
      "date": "2027-05-15",
      "headline": "⭐ šlágr, 33. kolo"
-    },
-    {
-     "id": "fd-558490",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Como 1907 – Bologna",
-     "date": "2026-12-12",
-     "time": "20:45",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-558498",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Lazio – Roma",
-     "date": "2026-12-13",
-     "time": "12:30",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-558495",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Inter – Torino",
-     "date": "2026-12-13",
-     "time": "15:00",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-558493",
@@ -1378,7 +1271,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-12T19:12:08.245Z",
+   "updatedAt": "2026-12-13T18:45:06.843Z",
    "count": 57,
    "events": [
     {
