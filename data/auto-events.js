@@ -1,19 +1,19 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-13T18:45:06.843Z",
+ "updatedAt": "2026-12-14T20:19:23.108Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-13T18:45:06.843Z",
+   "updatedAt": "2026-12-14T20:19:23.108Z",
    "count": 22,
    "events": [
     {
-     "id": "ufc-2027-03-27",
+     "id": "ufc-2027-03-28",
      "category": "mma",
      "org": "UFC",
      "title": "UFC Fight Night 302",
-     "date": "2027-03-27",
+     "date": "2027-03-28",
      "venue": "IG Arena",
      "city": "Nagoya",
      "country": "Japan",
@@ -254,7 +254,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-13T18:45:06.843Z",
+   "updatedAt": "2026-12-14T20:19:23.108Z",
    "count": 13,
    "events": [
     {
@@ -410,8 +410,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-13T18:45:06.843Z",
-   "count": 96,
+   "updatedAt": "2026-12-14T20:19:23.108Z",
+   "count": 85,
    "events": [
     {
      "id": "fd-575285",
@@ -448,51 +448,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560682",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Sunderland – Nottingham",
-     "date": "2026-12-13",
-     "time": "15:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-560685",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Brighton Hove – Everton",
-     "date": "2026-12-13",
-     "time": "15:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-560688",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Arsenal – Bournemouth",
-     "date": "2026-12-13",
-     "time": "15:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-560687",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Coventry City – Aston Villa",
-     "date": "2026-12-13",
-     "time": "17:30",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-560683",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Crystal Palace – Man United",
-     "date": "2026-12-13",
-     "time": "20:00",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-560684",
@@ -828,24 +783,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 37. kolo"
     },
     {
-     "id": "fd-564786",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Sociedad – Getafe",
-     "date": "2026-12-13",
-     "time": "18:30",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-564780",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Real Madrid – Osasuna",
-     "date": "2026-12-13",
-     "time": "21:00",
-     "headline": "16. kolo"
-    },
-    {
      "id": "fd-564778",
      "category": "football",
      "org": "La Liga",
@@ -961,15 +898,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 35. kolo"
     },
     {
-     "id": "fd-565885",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Bremen – Leverkusen",
-     "date": "2026-12-13",
-     "time": "19:30",
-     "headline": "13. kolo"
-    },
-    {
      "id": "fd-565894",
      "category": "football",
      "org": "Bundesliga",
@@ -1082,33 +1010,6 @@ const AUTO_DATA = {
      "title": "Leverkusen – Bayern",
      "date": "2027-05-15",
      "headline": "⭐ šlágr, 33. kolo"
-    },
-    {
-     "id": "fd-558493",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Parma – Fiorentina",
-     "date": "2026-12-13",
-     "time": "18:00",
-     "headline": "15. kolo"
-    },
-    {
-     "id": "fd-558489",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Napoli – Milan",
-     "date": "2026-12-13",
-     "time": "20:45",
-     "headline": "⭐ šlágr, 15. kolo"
-    },
-    {
-     "id": "fd-558497",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Atalanta – Genoa",
-     "date": "2026-12-14",
-     "time": "18:30",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-558496",
@@ -1271,21 +1172,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-13T18:45:06.843Z",
+   "updatedAt": "2026-12-14T20:19:23.108Z",
    "count": 57,
    "events": [
-    {
-     "id": "tm-Z698xZu0Z16vu4-e_a",
-     "category": "concert",
-     "org": "Bryan Adams",
-     "title": "Bryan Adams: Roll with the Punches",
-     "date": "2026-12-13",
-     "time": "20:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/bryan-adams-roll-with-the-punches-vstupenky/1355842649"
-    },
     {
      "id": "tm-Z698xZu0Z1ku3GVjw",
      "category": "concert",
@@ -1896,6 +1785,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1473672244"
+    },
+    {
+     "id": "tm-Z698xZ5rZ16v0MqO1o",
+     "category": "concert",
+     "org": "Backstreet Boys",
+     "title": "Backstreet Boys: Into The Millennium - Homecoming",
+     "date": "2027-06-26",
+     "time": "20:00",
+     "venue": "Ernst-Happel-Stadion",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/backstreet-boys-into-the-millennium-homecoming-tickets/1937760291"
     },
     {
      "id": "tm-Z698xZ5rZ16vOFPore",
