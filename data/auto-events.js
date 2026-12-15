@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-14T20:19:23.108Z",
+ "updatedAt": "2026-12-15T23:58:53.801Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-14T20:19:23.108Z",
+   "updatedAt": "2026-12-15T23:58:53.801Z",
    "count": 22,
    "events": [
     {
@@ -254,7 +254,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-14T20:19:23.108Z",
+   "updatedAt": "2026-12-15T23:58:53.801Z",
    "count": 13,
    "events": [
     {
@@ -263,6 +263,7 @@ const AUTO_DATA = {
      "org": "Cage Warriors",
      "title": "Cage Warriors 217: Rome",
      "date": "2027-02-27",
+     "venue": "Atlantico Live",
      "city": "Rome",
      "country": "Italy",
      "url": "https://next-fight.com/en/event/cw-217-cage-warriors-217-rome"
@@ -410,8 +411,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-14T20:19:23.108Z",
-   "count": 85,
+   "updatedAt": "2026-12-15T23:58:53.801Z",
+   "count": 92,
    "events": [
     {
      "id": "fd-575285",
@@ -448,15 +449,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560684",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Hull City – Tottenham",
-     "date": "2026-12-14",
-     "time": "21:00",
-     "headline": "15. kolo"
     },
     {
      "id": "fd-560695",
@@ -639,6 +631,96 @@ const AUTO_DATA = {
      "headline": "17. kolo"
     },
     {
+     "id": "fd-560716",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Hull City – Leeds United",
+     "date": "2026-12-29",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560719",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Tottenham – Brighton Hove",
+     "date": "2026-12-29",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560720",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Everton – Man City",
+     "date": "2026-12-29",
+     "time": "21:15",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560712",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Fulham – Arsenal",
+     "date": "2026-12-30",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560713",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Coventry City – Brentford",
+     "date": "2026-12-30",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560715",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Newcastle – Nottingham",
+     "date": "2026-12-30",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560717",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Man United – Sunderland",
+     "date": "2026-12-30",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560721",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Crystal Palace – Bournemouth",
+     "date": "2026-12-30",
+     "time": "20:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560714",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Aston Villa – Liverpool",
+     "date": "2026-12-30",
+     "time": "21:15",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560718",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Ipswich Town – Chelsea",
+     "date": "2026-12-30",
+     "time": "21:15",
+     "headline": "18. kolo"
+    },
+    {
      "id": "fd-560731",
      "category": "football",
      "org": "Premier League",
@@ -781,15 +863,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564778",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Espanyol – Celta",
-     "date": "2026-12-14",
-     "time": "21:00",
-     "headline": "16. kolo"
     },
     {
      "id": "fd-564797",
@@ -1012,15 +1085,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 33. kolo"
     },
     {
-     "id": "fd-558496",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Juventus – Monza",
-     "date": "2026-12-14",
-     "time": "20:45",
-     "headline": "15. kolo"
-    },
-    {
      "id": "fd-558482",
      "category": "football",
      "org": "Serie A",
@@ -1172,8 +1236,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-14T20:19:23.108Z",
-   "count": 57,
+   "updatedAt": "2026-12-15T23:58:53.801Z",
+   "count": 58,
    "events": [
     {
      "id": "tm-Z698xZu0Z1ku3GVjw",
@@ -1833,6 +1897,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/bruno-mars-the-romantic-tour-tickets/1074540707"
+    },
+    {
+     "id": "tm-Z698xZ5rZ16vv7_Z-f",
+     "category": "concert",
+     "org": "Nimo",
+     "title": "NIMO: Home Sweet Home Arena Tour 2027",
+     "date": "2027-09-26",
+     "time": "19:30",
+     "venue": "Wiener Stadthalle - Halle D",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/nimo-home-sweet-home-arena-tour-2027-tickets/1044640854"
     },
     {
      "id": "tm-Z698xZ5rZa7YE",
