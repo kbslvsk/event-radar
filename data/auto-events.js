@@ -1,22 +1,33 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-15T23:58:53.801Z",
+ "updatedAt": "2026-12-16T15:00:26.241Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-15T23:58:53.801Z",
-   "count": 22,
+   "updatedAt": "2026-12-16T15:00:26.241Z",
+   "count": 23,
    "events": [
     {
      "id": "ufc-2027-03-28",
      "category": "mma",
      "org": "UFC",
-     "title": "UFC Fight Night 302",
+     "title": "UFC Fight Night 303",
      "date": "2027-03-28",
      "venue": "IG Arena",
      "city": "Nagoya",
      "country": "Japan",
+     "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
+    },
+    {
+     "id": "ufc-2027-03-20",
+     "category": "mma",
+     "org": "UFC",
+     "title": "UFC Fight Night 302",
+     "date": "2027-03-20",
+     "venue": "The O2 Arena",
+     "city": "London",
+     "country": "England",
      "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
     },
     {
@@ -254,7 +265,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-15T23:58:53.801Z",
+   "updatedAt": "2026-12-16T15:00:26.241Z",
    "count": 13,
    "events": [
     {
@@ -411,7 +422,7 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-15T23:58:53.801Z",
+   "updatedAt": "2026-12-16T15:00:26.241Z",
    "count": 92,
    "events": [
     {
@@ -1236,8 +1247,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-15T23:58:53.801Z",
-   "count": 58,
+   "updatedAt": "2026-12-16T15:00:26.241Z",
+   "count": 59,
    "events": [
     {
      "id": "tm-Z698xZu0Z1ku3GVjw",
@@ -1502,6 +1513,18 @@ const AUTO_DATA = {
      "city": "Praha 9",
      "country": "Czech Republic",
      "url": "https://www.ticketmaster.cz/event/richard-krajco-50-vstupenky/1599667630"
+    },
+    {
+     "id": "tm-Z698xZu0Z1k-xCffg",
+     "category": "concert",
+     "org": "Jennifer Lopez",
+     "title": "Jennifer Lopez",
+     "date": "2027-06-08",
+     "time": "20:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/jennifer-lopez-vstupenky/862394535"
     },
     {
      "id": "tm-Z698xZu0Z16v4tvFve",
