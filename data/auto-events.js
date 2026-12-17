@@ -1,12 +1,12 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-16T15:00:26.241Z",
+ "updatedAt": "2026-12-17T10:44:01.596Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-16T15:00:26.241Z",
-   "count": 23,
+   "updatedAt": "2026-12-17T10:44:01.596Z",
+   "count": 24,
    "events": [
     {
      "id": "ufc-2027-03-28",
@@ -28,6 +28,17 @@ const AUTO_DATA = {
      "venue": "The O2 Arena",
      "city": "London",
      "country": "England",
+     "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
+    },
+    {
+     "id": "ufc-2027-03-13",
+     "category": "mma",
+     "org": "UFC",
+     "title": "UFC 338",
+     "date": "2027-03-13",
+     "venue": "Honda Center",
+     "city": "Anaheim, California",
+     "country": "U.S.",
      "url": "https://en.wikipedia.org/wiki/List_of_UFC_events"
     },
     {
@@ -265,7 +276,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-16T15:00:26.241Z",
+   "updatedAt": "2026-12-17T10:44:01.596Z",
    "count": 13,
    "events": [
     {
@@ -422,7 +433,7 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-16T15:00:26.241Z",
+   "updatedAt": "2026-12-17T10:44:01.596Z",
    "count": 92,
    "events": [
     {
@@ -1247,7 +1258,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-16T15:00:26.241Z",
+   "updatedAt": "2026-12-17T10:44:01.596Z",
    "count": 59,
    "events": [
     {
@@ -1518,13 +1529,13 @@ const AUTO_DATA = {
      "id": "tm-Z698xZu0Z1k-xCffg",
      "category": "concert",
      "org": "Jennifer Lopez",
-     "title": "Jennifer Lopez",
+     "title": "Jennifer Lopez - Space Angel Summer Tour 2027",
      "date": "2027-06-08",
      "time": "20:00",
      "venue": "O2 Arena",
      "city": "Praha 9",
      "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/jennifer-lopez-vstupenky/862394535"
+     "url": "https://www.ticketmaster.cz/event/jennifer-lopez-space-angel-summer-tour-2027-vstupenky/862394535"
     },
     {
      "id": "tm-Z698xZu0Z16v4tvFve",
