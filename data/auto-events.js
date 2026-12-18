@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-17T10:44:01.596Z",
+ "updatedAt": "2026-12-18T10:15:16.549Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-17T10:44:01.596Z",
+   "updatedAt": "2026-12-18T10:15:16.549Z",
    "count": 24,
    "events": [
     {
@@ -111,7 +111,7 @@ const AUTO_DATA = {
      "id": "ufc-2027-01-23",
      "category": "mma",
      "org": "UFC",
-     "title": "UFC Fight Night: Bonfim vs. Brady",
+     "title": "UFC Fight Night: Brady vs. Bonfim",
      "date": "2027-01-23",
      "venue": "Meta Apex",
      "city": "Las Vegas, Nevada",
@@ -276,7 +276,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-17T10:44:01.596Z",
+   "updatedAt": "2026-12-18T10:15:16.549Z",
    "count": 13,
    "events": [
     {
@@ -433,8 +433,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-17T10:44:01.596Z",
-   "count": 92,
+   "updatedAt": "2026-12-18T10:15:16.549Z",
+   "count": 93,
    "events": [
     {
      "id": "fd-575285",
@@ -741,6 +741,15 @@ const AUTO_DATA = {
      "date": "2026-12-30",
      "time": "21:15",
      "headline": "18. kolo"
+    },
+    {
+     "id": "fd-560724",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Leeds United – Everton",
+     "date": "2027-01-01",
+     "time": "21:00",
+     "headline": "19. kolo"
     },
     {
      "id": "fd-560731",
@@ -1258,7 +1267,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-17T10:44:01.596Z",
+   "updatedAt": "2026-12-18T10:15:16.549Z",
    "count": 59,
    "events": [
     {
