@@ -1,11 +1,11 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-18T10:15:16.549Z",
+ "updatedAt": "2026-12-19T09:49:29.187Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
    "ok": true,
-   "updatedAt": "2026-12-18T10:15:16.549Z",
+   "updatedAt": "2026-12-19T09:49:29.187Z",
    "count": 24,
    "events": [
     {
@@ -276,8 +276,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-18T10:15:16.549Z",
-   "count": 13,
+   "updatedAt": "2026-12-19T09:49:29.187Z",
+   "count": 11,
    "events": [
     {
      "id": "cage-warriors-2027-02-27",
@@ -346,31 +346,6 @@ const AUTO_DATA = {
      "url": "https://next-fight.com/en/event/cw-cage-warriors-seville"
     },
     {
-     "id": "one-2026-12-18",
-     "category": "mma",
-     "org": "ONE",
-     "title": "One on Prime Video 50: Cesar vs. Do",
-     "date": "2026-12-18",
-     "time": "17:00",
-     "headline": "Antonio Cesar vs. Viet Anh Do (bantamová váha)",
-     "venue": "Lumpinee Boxing Stadium",
-     "city": "Bangkok",
-     "country": "Thailand",
-     "url": "https://next-fight.com/en/event/one-championship-one-on-prime-video-50"
-    },
-    {
-     "id": "one-2026-12-18-one-friday-fights-183",
-     "category": "mma",
-     "org": "ONE",
-     "title": "One Friday Fights 183",
-     "date": "2026-12-18",
-     "time": "02:30",
-     "venue": "Lumpinee Boxing Stadium",
-     "city": "Bangkok",
-     "country": "Thailand",
-     "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-183"
-    },
-    {
      "id": "one-2027-01-15",
      "category": "mma",
      "org": "ONE",
@@ -433,8 +408,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-18T10:15:16.549Z",
-   "count": 93,
+   "updatedAt": "2026-12-19T09:49:29.187Z",
+   "count": 106,
    "events": [
     {
      "id": "fd-575285",
@@ -752,6 +727,69 @@ const AUTO_DATA = {
      "headline": "19. kolo"
     },
     {
+     "id": "fd-560730",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Brighton Hove – Man United",
+     "date": "2027-01-02",
+     "time": "13:30",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-560723",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Brentford – Crystal Palace",
+     "date": "2027-01-02",
+     "time": "16:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-560725",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Arsenal – Ipswich Town",
+     "date": "2027-01-02",
+     "time": "16:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-560726",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Sunderland – Hull City",
+     "date": "2027-01-02",
+     "time": "16:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-560727",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Liverpool – Coventry City",
+     "date": "2027-01-02",
+     "time": "16:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-560729",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Nottingham – Fulham",
+     "date": "2027-01-02",
+     "time": "16:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-560722",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Bournemouth – Aston Villa",
+     "date": "2027-01-02",
+     "time": "18:30",
+     "headline": "19. kolo"
+    },
+    {
      "id": "fd-560731",
      "category": "football",
      "org": "Premier League",
@@ -986,6 +1024,42 @@ const AUTO_DATA = {
      "headline": "17. kolo"
     },
     {
+     "id": "fd-564807",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Rayo Vallecano – Atleti",
+     "date": "2027-01-02",
+     "time": "14:00",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-564800",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Levante – Valencia",
+     "date": "2027-01-02",
+     "time": "16:15",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-564799",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Real Sociedad – Osasuna",
+     "date": "2027-01-02",
+     "time": "18:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-564805",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Espanyol – Barça",
+     "date": "2027-01-02",
+     "time": "21:00",
+     "headline": "18. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1000,15 +1074,6 @@ const AUTO_DATA = {
      "title": "Real Madrid – Barça",
      "date": "2027-05-09",
      "headline": "⭐ šlágr, 35. kolo"
-    },
-    {
-     "id": "fd-565894",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Bayern – Bremen",
-     "date": "2026-12-18",
-     "time": "20:30",
-     "headline": "14. kolo"
     },
     {
      "id": "fd-565895",
@@ -1116,24 +1181,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 33. kolo"
     },
     {
-     "id": "fd-558482",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Frosinone – Lazio",
-     "date": "2026-12-18",
-     "time": "18:30",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-558486",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Lecce – Inter",
-     "date": "2026-12-18",
-     "time": "20:45",
-     "headline": "16. kolo"
-    },
-    {
      "id": "fd-558480",
      "category": "football",
      "org": "Serie A",
@@ -1206,6 +1253,51 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-558473",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Cagliari – Genoa",
+     "date": "2027-01-02",
+     "time": "12:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-558474",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Torino – Venezia FC",
+     "date": "2027-01-02",
+     "time": "15:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-558478",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Fiorentina – Lazio",
+     "date": "2027-01-02",
+     "time": "15:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-558471",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Roma – Frosinone",
+     "date": "2027-01-02",
+     "time": "18:00",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-558475",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Monza – Milan",
+     "date": "2027-01-02",
+     "time": "20:45",
+     "headline": "17. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1267,8 +1359,8 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-18T10:15:16.549Z",
-   "count": 59,
+   "updatedAt": "2026-12-19T09:49:29.187Z",
+   "count": 60,
    "events": [
     {
      "id": "tm-Z698xZu0Z1ku3GVjw",
@@ -1772,6 +1864,18 @@ const AUTO_DATA = {
      "city": "Praha 9",
      "country": "Czech Republic",
      "url": "https://www.ticketmaster.cz/event/till-lindemann-vstupenky/1456663717"
+    },
+    {
+     "id": "tm-Z698xZu0Z1kkbQF14",
+     "category": "concert",
+     "org": "4 Tenoři – koncert",
+     "title": "4 Tenoři 10 years on the scene",
+     "date": "2027-12-18",
+     "time": "19:00",
+     "venue": "O2 Arena",
+     "city": "Praha 9",
+     "country": "Czech Republic",
+     "url": "https://www.ticketmaster.cz/event/4-tenori-10-let-na-scene-vstupenky/198688295"
     },
     {
      "id": "tm-Z698xZ5rZ1kaNASqI",
