@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-20T09:52:12.159Z",
+ "updatedAt": "2026-12-21T11:27:29.233Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-20T09:52:12.159Z",
+   "updatedAt": "2026-12-21T11:27:29.233Z",
    "count": 11,
    "events": [
     {
@@ -409,8 +409,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-20T09:52:12.159Z",
-   "count": 100,
+   "updatedAt": "2026-12-21T11:27:29.233Z",
+   "count": 84,
    "events": [
     {
      "id": "fd-575285",
@@ -447,42 +447,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560693",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Brighton Hove – Ipswich Town",
-     "date": "2026-12-20",
-     "time": "15:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-560694",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Nottingham – Everton",
-     "date": "2026-12-20",
-     "time": "15:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-560697",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Sunderland – Crystal Palace",
-     "date": "2026-12-20",
-     "time": "15:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-560699",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Arsenal – Man United",
-     "date": "2026-12-20",
-     "time": "17:30",
-     "headline": "⭐ šlágr, 16. kolo"
     },
     {
      "id": "fd-560701",
@@ -899,51 +863,6 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 37. kolo"
     },
     {
-     "id": "fd-564795",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Rayo Vallecano – Málaga",
-     "date": "2026-12-20",
-     "time": "14:00",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-564794",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Celta – Atleti",
-     "date": "2026-12-20",
-     "time": "16:15",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-564789",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Getafe – Levante",
-     "date": "2026-12-20",
-     "time": "18:30",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-564790",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Alavés – Elche",
-     "date": "2026-12-20",
-     "time": "18:30",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-564796",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Deportivo – Real Madrid",
-     "date": "2026-12-20",
-     "time": "21:00",
-     "headline": "17. kolo"
-    },
-    {
      "id": "fd-564788",
      "category": "football",
      "org": "La Liga",
@@ -1034,6 +953,15 @@ const AUTO_DATA = {
      "headline": "18. kolo"
     },
     {
+     "id": "fd-564803",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Real Betis – Alavés",
+     "date": "2027-01-04",
+     "time": "21:00",
+     "headline": "18. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1048,33 +976,6 @@ const AUTO_DATA = {
      "title": "Real Madrid – Barça",
      "date": "2027-05-09",
      "headline": "⭐ šlágr, 35. kolo"
-    },
-    {
-     "id": "fd-565897",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Freiburg – Stuttgart",
-     "date": "2026-12-20",
-     "time": "15:30",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-565900",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Union Berlin – Hoffenheim",
-     "date": "2026-12-20",
-     "time": "17:30",
-     "headline": "14. kolo"
-    },
-    {
-     "id": "fd-565893",
-     "category": "football",
-     "org": "Bundesliga",
-     "title": "Schalke – M'gladbach",
-     "date": "2026-12-20",
-     "time": "19:30",
-     "headline": "14. kolo"
     },
     {
      "id": "fd-565916",
@@ -1108,51 +1009,6 @@ const AUTO_DATA = {
      "title": "Leverkusen – Bayern",
      "date": "2027-05-15",
      "headline": "⭐ šlágr, 33. kolo"
-    },
-    {
-     "id": "fd-558484",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Fiorentina – Bologna",
-     "date": "2026-12-20",
-     "time": "12:30",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-558487",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Torino – Cagliari",
-     "date": "2026-12-20",
-     "time": "15:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-558488",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Venezia FC – Monza",
-     "date": "2026-12-20",
-     "time": "15:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-558485",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Genoa – Udinese",
-     "date": "2026-12-20",
-     "time": "18:00",
-     "headline": "16. kolo"
-    },
-    {
-     "id": "fd-558483",
-     "category": "football",
-     "org": "Serie A",
-     "title": "Atalanta – Napoli",
-     "date": "2026-12-20",
-     "time": "20:45",
-     "headline": "16. kolo"
     },
     {
      "id": "fd-558473",
@@ -1306,7 +1162,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-20T09:52:12.159Z",
+   "updatedAt": "2026-12-21T11:27:29.233Z",
    "count": 60,
    "events": [
     {
