@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-21T11:27:29.233Z",
+ "updatedAt": "2026-12-22T10:57:34.067Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,15 +277,16 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-21T11:27:29.233Z",
+   "updatedAt": "2026-12-22T10:57:34.067Z",
    "count": 11,
    "events": [
     {
      "id": "cage-warriors-2027-02-27",
      "category": "mma",
      "org": "Cage Warriors",
-     "title": "Cage Warriors 217: Rome",
+     "title": "Cage Warriors 217: Rome: Sousa vs. Bellandi",
      "date": "2027-02-27",
+     "headline": "Gustavo Sousa vs. Dario Bellandi (střední váha, o titul)",
      "venue": "Atlantico Live",
      "city": "Rome",
      "country": "Italy",
@@ -409,8 +410,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-21T11:27:29.233Z",
-   "count": 84,
+   "updatedAt": "2026-12-22T10:57:34.067Z",
+   "count": 90,
    "events": [
     {
      "id": "fd-575285",
@@ -447,15 +448,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560701",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Chelsea – Aston Villa",
-     "date": "2026-12-21",
-     "time": "21:00",
-     "headline": "16. kolo"
     },
     {
      "id": "fd-560702",
@@ -728,6 +720,51 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 19. kolo"
     },
     {
+     "id": "fd-560732",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Arsenal – Brentford",
+     "date": "2027-01-05",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560735",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Brighton Hove – Bournemouth",
+     "date": "2027-01-05",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560736",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Nottingham – Hull City",
+     "date": "2027-01-05",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560738",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Everton – Aston Villa",
+     "date": "2027-01-05",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560739",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Sunderland – Liverpool",
+     "date": "2027-01-05",
+     "time": "21:15",
+     "headline": "20. kolo"
+    },
+    {
      "id": "fd-560759",
      "category": "football",
      "org": "Premier League",
@@ -861,15 +898,6 @@ const AUTO_DATA = {
      "date": "2027-05-23",
      "time": "16:00",
      "headline": "⭐ šlágr, 37. kolo"
-    },
-    {
-     "id": "fd-564788",
-     "category": "football",
-     "org": "La Liga",
-     "title": "Athletic – Real Betis",
-     "date": "2026-12-21",
-     "time": "21:00",
-     "headline": "17. kolo"
     },
     {
      "id": "fd-564807",
@@ -1101,6 +1129,33 @@ const AUTO_DATA = {
      "headline": "17. kolo"
     },
     {
+     "id": "fd-558461",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Genoa – Monza",
+     "date": "2027-01-05",
+     "time": "18:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558462",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Venezia FC – Roma",
+     "date": "2027-01-05",
+     "time": "18:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558464",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Milan – Fiorentina",
+     "date": "2027-01-05",
+     "time": "20:45",
+     "headline": "18. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1162,7 +1217,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-21T11:27:29.233Z",
+   "updatedAt": "2026-12-22T10:57:34.067Z",
    "count": 60,
    "events": [
     {
