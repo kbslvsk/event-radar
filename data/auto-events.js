@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-22T10:57:34.067Z",
+ "updatedAt": "2026-12-23T11:06:35.025Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-22T10:57:34.067Z",
+   "updatedAt": "2026-12-23T11:06:35.025Z",
    "count": 11,
    "events": [
     {
@@ -348,18 +348,6 @@ const AUTO_DATA = {
      "url": "https://next-fight.com/en/event/cw-cage-warriors-seville"
     },
     {
-     "id": "one-2027-01-15",
-     "category": "mma",
-     "org": "ONE",
-     "title": "One Friday Fights 185: Alyshov vs. Bumina-ang",
-     "date": "2027-01-15",
-     "headline": "Elbek Alyshov vs. Carlo Bumina-ang (pérová váha, o titul)",
-     "venue": "Lumpinee Boxing Stadium",
-     "city": "Bangkok",
-     "country": "Thailand",
-     "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-185"
-    },
-    {
      "id": "one-2027-01-16",
      "category": "mma",
      "org": "ONE",
@@ -370,6 +358,18 @@ const AUTO_DATA = {
      "city": "Ota",
      "country": "Tokyo",
      "url": "https://next-fight.com/en/event/one-championship-one-samurai-7"
+    },
+    {
+     "id": "one-2027-01-29",
+     "category": "mma",
+     "org": "ONE",
+     "title": "One Friday Fights 185: Alyshov vs. Bumina-ang",
+     "date": "2027-01-29",
+     "headline": "Elbek Alyshov vs. Carlo Bumina-ang (pérová váha, o titul)",
+     "venue": "Lumpinee Boxing Stadium",
+     "city": "Bangkok",
+     "country": "Thailand",
+     "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-185"
     },
     {
      "id": "rizin-2026-12-31",
@@ -410,8 +410,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-22T10:57:34.067Z",
-   "count": 90,
+   "updatedAt": "2026-12-23T11:06:35.025Z",
+   "count": 99,
    "events": [
     {
      "id": "fd-575285",
@@ -761,6 +761,42 @@ const AUTO_DATA = {
      "org": "Premier League",
      "title": "Sunderland – Liverpool",
      "date": "2027-01-05",
+     "time": "21:15",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560737",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Fulham – Tottenham",
+     "date": "2027-01-06",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560740",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Crystal Palace – Chelsea",
+     "date": "2027-01-06",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560741",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Ipswich Town – Coventry City",
+     "date": "2027-01-06",
+     "time": "20:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560733",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Leeds United – Man City",
+     "date": "2027-01-06",
      "time": "21:15",
      "headline": "20. kolo"
     },
@@ -1156,6 +1192,51 @@ const AUTO_DATA = {
      "headline": "18. kolo"
     },
     {
+     "id": "fd-558465",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Juventus – Torino",
+     "date": "2027-01-06",
+     "time": "12:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558459",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Frosinone – Bologna",
+     "date": "2027-01-06",
+     "time": "15:00",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558468",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Lecce – Parma",
+     "date": "2027-01-06",
+     "time": "15:00",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558466",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Atalanta – Como 1907",
+     "date": "2027-01-06",
+     "time": "18:00",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558467",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Lazio – Inter",
+     "date": "2027-01-06",
+     "time": "20:45",
+     "headline": "18. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1217,7 +1298,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-22T10:57:34.067Z",
+   "updatedAt": "2026-12-23T11:06:35.025Z",
    "count": 60,
    "events": [
     {
