@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-23T11:06:35.025Z",
+ "updatedAt": "2026-12-24T11:07:37.184Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-23T11:06:35.025Z",
+   "updatedAt": "2026-12-24T11:07:37.184Z",
    "count": 11,
    "events": [
     {
@@ -410,8 +410,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-23T11:06:35.025Z",
-   "count": 99,
+   "updatedAt": "2026-12-24T11:07:37.184Z",
+   "count": 102,
    "events": [
     {
      "id": "fd-575285",
@@ -801,6 +801,15 @@ const AUTO_DATA = {
      "headline": "20. kolo"
     },
     {
+     "id": "fd-560734",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Man United – Newcastle",
+     "date": "2027-01-07",
+     "time": "21:00",
+     "headline": "20. kolo"
+    },
+    {
      "id": "fd-560759",
      "category": "football",
      "org": "Premier League",
@@ -819,21 +828,21 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 23. kolo"
     },
     {
-     "id": "fd-560772",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Arsenal – Liverpool",
-     "date": "2027-02-06",
-     "time": "16:00",
-     "headline": "⭐ šlágr, 24. kolo"
-    },
-    {
      "id": "fd-560780",
      "category": "football",
      "org": "Premier League",
      "title": "Man United – Chelsea",
      "date": "2027-02-06",
-     "time": "16:00",
+     "time": "18:30",
+     "headline": "⭐ šlágr, 24. kolo"
+    },
+    {
+     "id": "fd-560772",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Arsenal – Liverpool",
+     "date": "2027-02-07",
+     "time": "17:30",
      "headline": "⭐ šlágr, 24. kolo"
     },
     {
@@ -842,17 +851,8 @@ const AUTO_DATA = {
      "org": "Premier League",
      "title": "Tottenham – Man City",
      "date": "2027-02-10",
-     "time": "21:00",
+     "time": "21:15",
      "headline": "⭐ šlágr, 25. kolo"
-    },
-    {
-     "id": "fd-560803",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Man United – Arsenal",
-     "date": "2027-02-27",
-     "time": "16:00",
-     "headline": "⭐ šlágr, 27. kolo"
     },
     {
      "id": "fd-560809",
@@ -860,7 +860,16 @@ const AUTO_DATA = {
      "org": "Premier League",
      "title": "Tottenham – Liverpool",
      "date": "2027-02-27",
-     "time": "16:00",
+     "time": "18:30",
+     "headline": "⭐ šlágr, 27. kolo"
+    },
+    {
+     "id": "fd-560803",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Man United – Arsenal",
+     "date": "2027-02-28",
+     "time": "17:30",
      "headline": "⭐ šlágr, 27. kolo"
     },
     {
@@ -1237,6 +1246,24 @@ const AUTO_DATA = {
      "headline": "18. kolo"
     },
     {
+     "id": "fd-558460",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Sassuolo – Udinese",
+     "date": "2027-01-07",
+     "time": "18:30",
+     "headline": "18. kolo"
+    },
+    {
+     "id": "fd-558463",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Napoli – Cagliari",
+     "date": "2027-01-07",
+     "time": "20:45",
+     "headline": "18. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1298,7 +1325,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-23T11:06:35.025Z",
+   "updatedAt": "2026-12-24T11:07:37.184Z",
    "count": 60,
    "events": [
     {
