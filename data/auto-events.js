@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-24T11:07:37.184Z",
+ "updatedAt": "2026-12-25T11:17:08.742Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-24T11:07:37.184Z",
+   "updatedAt": "2026-12-25T11:17:08.742Z",
    "count": 11,
    "events": [
     {
@@ -410,8 +410,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-24T11:07:37.184Z",
-   "count": 102,
+   "updatedAt": "2026-12-25T11:17:08.742Z",
+   "count": 104,
    "events": [
     {
      "id": "fd-575285",
@@ -1035,6 +1035,15 @@ const AUTO_DATA = {
      "headline": "18. kolo"
     },
     {
+     "id": "fd-564809",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Elche – Getafe",
+     "date": "2027-01-08",
+     "time": "21:00",
+     "headline": "19. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1049,6 +1058,15 @@ const AUTO_DATA = {
      "title": "Real Madrid – Barça",
      "date": "2027-05-09",
      "headline": "⭐ šlágr, 35. kolo"
+    },
+    {
+     "id": "fd-565908",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Dortmund – Mainz",
+     "date": "2027-01-08",
+     "time": "20:30",
+     "headline": "15. kolo"
     },
     {
      "id": "fd-565916",
@@ -1325,7 +1343,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-24T11:07:37.184Z",
+   "updatedAt": "2026-12-25T11:17:08.742Z",
    "count": 60,
    "events": [
     {
