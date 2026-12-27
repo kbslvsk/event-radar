@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-26T10:46:22.648Z",
+ "updatedAt": "2026-12-27T10:55:17.867Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,8 +277,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-26T10:46:22.648Z",
-   "count": 11,
+   "updatedAt": "2026-12-27T10:55:17.867Z",
+   "count": 12,
    "events": [
     {
      "id": "cage-warriors-2027-02-27",
@@ -372,6 +372,19 @@ const AUTO_DATA = {
      "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-185"
     },
     {
+     "id": "one-2027-01-29-one-on-prime-video-51",
+     "category": "mma",
+     "org": "ONE",
+     "title": "One on Prime Video 51: Tynan vs. Godoy",
+     "date": "2027-01-29",
+     "time": "10:00",
+     "headline": "Ben Tynan vs. Marlon Godoy (těžká váha)",
+     "venue": "Lumpinee Boxing Stadium",
+     "city": "Bangkok",
+     "country": "Thailand",
+     "url": "https://next-fight.com/en/event/one-championship-one-on-prime-video-51"
+    },
+    {
      "id": "rizin-2026-12-31",
      "category": "mma",
      "org": "RIZIN",
@@ -410,8 +423,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-26T10:46:22.648Z",
-   "count": 116,
+   "updatedAt": "2026-12-27T10:55:17.867Z",
+   "count": 120,
    "events": [
     {
      "id": "fd-575285",
@@ -448,69 +461,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560702",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Aston Villa – Leeds United",
-     "date": "2026-12-26",
-     "time": "13:30",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560705",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Everton – Sunderland",
-     "date": "2026-12-26",
-     "time": "16:00",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560708",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Fulham – Brighton Hove",
-     "date": "2026-12-26",
-     "time": "16:00",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560709",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Tottenham – Bournemouth",
-     "date": "2026-12-26",
-     "time": "16:00",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560711",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Ipswich Town – Brentford",
-     "date": "2026-12-26",
-     "time": "16:00",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560710",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Hull City – Liverpool",
-     "date": "2026-12-26",
-     "time": "18:30",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560707",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Newcastle – Man City",
-     "date": "2026-12-26",
-     "time": "21:00",
-     "headline": "17. kolo"
     },
     {
      "id": "fd-560706",
@@ -1071,6 +1021,51 @@ const AUTO_DATA = {
      "headline": "19. kolo"
     },
     {
+     "id": "fd-564814",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Alavés – Real Sociedad",
+     "date": "2027-01-10",
+     "time": "14:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-564816",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Espanyol – Real Betis",
+     "date": "2027-01-10",
+     "time": "16:15",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-564817",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Valencia – Málaga",
+     "date": "2027-01-10",
+     "time": "16:15",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-564808",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Athletic – Villarreal",
+     "date": "2027-01-10",
+     "time": "18:30",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-564811",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Osasuna – Barça",
+     "date": "2027-01-10",
+     "time": "21:00",
+     "headline": "19. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1147,6 +1142,24 @@ const AUTO_DATA = {
      "title": "M'gladbach – Bayern",
      "date": "2027-01-09",
      "time": "18:30",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-565909",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Bremen – Union Berlin",
+     "date": "2027-01-10",
+     "time": "15:30",
+     "headline": "15. kolo"
+    },
+    {
+     "id": "fd-565903",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "HSV – Leverkusen",
+     "date": "2027-01-10",
+     "time": "17:30",
      "headline": "15. kolo"
     },
     {
@@ -1390,6 +1403,42 @@ const AUTO_DATA = {
      "headline": "19. kolo"
     },
     {
+     "id": "fd-558457",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Como 1907 – Lazio",
+     "date": "2027-01-10",
+     "time": "12:30",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-558449",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Fiorentina – Lecce",
+     "date": "2027-01-10",
+     "time": "15:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-558454",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Parma – Venezia FC",
+     "date": "2027-01-10",
+     "time": "15:00",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-558451",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Torino – Atalanta",
+     "date": "2027-01-10",
+     "time": "18:00",
+     "headline": "19. kolo"
+    },
+    {
      "id": "fd-558453",
      "category": "football",
      "org": "Serie A",
@@ -1451,7 +1500,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-26T10:46:22.648Z",
+   "updatedAt": "2026-12-27T10:55:17.867Z",
    "count": 60,
    "events": [
     {
