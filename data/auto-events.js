@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-27T10:55:17.867Z",
+ "updatedAt": "2026-12-28T12:44:27.070Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,9 +277,20 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-27T10:55:17.867Z",
-   "count": 12,
+   "updatedAt": "2026-12-28T12:44:27.070Z",
+   "count": 13,
    "events": [
+    {
+     "id": "cage-warriors-2027-01-30",
+     "category": "mma",
+     "org": "Cage Warriors",
+     "title": "Cage Warriors Academy Lowlands 21",
+     "date": "2027-01-30",
+     "venue": "Sportcentrum Sportvision",
+     "city": "Eindhoven",
+     "country": "The Netherlands",
+     "url": "https://next-fight.com/en/event/cwa-cage-warriors-academy-lowlands-21"
+    },
     {
      "id": "cage-warriors-2027-02-27",
      "category": "mma",
@@ -388,8 +399,9 @@ const AUTO_DATA = {
      "id": "rizin-2026-12-31",
      "category": "mma",
      "org": "RIZIN",
-     "title": "RIZIN New Year's Eve Event: Shaidullaev vs. Akimoto",
+     "title": "Super Rizin 6: Shaidullaev vs. Akimoto",
      "date": "2026-12-31",
+     "time": "02:00",
      "headline": "Rajabali Shaidullaev vs. Kyoma Akimoto (pérová váha, o titul)",
      "venue": "Vantelin Dome Nagoya",
      "city": "Nagoya",
@@ -423,7 +435,7 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-27T10:55:17.867Z",
+   "updatedAt": "2026-12-28T12:44:27.070Z",
    "count": 120,
    "events": [
     {
@@ -461,33 +473,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560706",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Coventry City – Chelsea",
-     "date": "2026-12-27",
-     "time": "15:00",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560703",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Man United – Nottingham",
-     "date": "2026-12-27",
-     "time": "17:30",
-     "headline": "17. kolo"
-    },
-    {
-     "id": "fd-560704",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Crystal Palace – Arsenal",
-     "date": "2026-12-27",
-     "time": "20:00",
-     "headline": "17. kolo"
     },
     {
      "id": "fd-560716",
@@ -1066,6 +1051,15 @@ const AUTO_DATA = {
      "headline": "19. kolo"
     },
     {
+     "id": "fd-564815",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Sevilla FC – Celta",
+     "date": "2027-01-11",
+     "time": "21:00",
+     "headline": "19. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1448,6 +1442,24 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 19. kolo"
     },
     {
+     "id": "fd-558456",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Cagliari – Sassuolo",
+     "date": "2027-01-11",
+     "time": "18:30",
+     "headline": "19. kolo"
+    },
+    {
+     "id": "fd-558450",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Udinese – Napoli",
+     "date": "2027-01-11",
+     "time": "20:45",
+     "headline": "19. kolo"
+    },
+    {
      "id": "fd-558419",
      "category": "football",
      "org": "Serie A",
@@ -1500,21 +1512,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-27T10:55:17.867Z",
-   "count": 60,
+   "updatedAt": "2026-12-28T12:44:27.070Z",
+   "count": 59,
    "events": [
-    {
-     "id": "tm-Z698xZu0Z1ku3GVjw",
-     "category": "concert",
-     "org": "Drupi",
-     "title": "DRUPI",
-     "date": "2026-12-27",
-     "time": "20:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/drupi-vstupenky/352334732"
-    },
     {
      "id": "tm-Z698xZu0Z1krFAUqa",
      "category": "concert",
