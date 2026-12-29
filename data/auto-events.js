@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-28T12:44:27.070Z",
+ "updatedAt": "2026-12-29T11:56:32.398Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-28T12:44:27.070Z",
+   "updatedAt": "2026-12-29T11:56:32.398Z",
    "count": 13,
    "events": [
     {
@@ -435,8 +435,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-28T12:44:27.070Z",
-   "count": 120,
+   "updatedAt": "2026-12-29T11:56:32.398Z",
+   "count": 124,
    "events": [
     {
      "id": "fd-575285",
@@ -1157,6 +1157,42 @@ const AUTO_DATA = {
      "headline": "15. kolo"
     },
     {
+     "id": "fd-565914",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "RB Leipzig – Stuttgart",
+     "date": "2027-01-12",
+     "time": "18:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-565911",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Mainz – Hoffenheim",
+     "date": "2027-01-12",
+     "time": "20:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-565917",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Augsburg – M'gladbach",
+     "date": "2027-01-12",
+     "time": "20:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-565919",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "1. FC Köln – Dortmund",
+     "date": "2027-01-12",
+     "time": "20:30",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-565916",
      "category": "football",
      "org": "Bundesliga",
@@ -1512,7 +1548,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-28T12:44:27.070Z",
+   "updatedAt": "2026-12-29T11:56:32.398Z",
    "count": 59,
    "events": [
     {
