@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-29T11:56:32.398Z",
+ "updatedAt": "2026-12-30T11:29:33.238Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-29T11:56:32.398Z",
+   "updatedAt": "2026-12-30T11:29:33.238Z",
    "count": 13,
    "events": [
     {
@@ -307,8 +307,9 @@ const AUTO_DATA = {
      "id": "cage-warriors-2027-03-06",
      "category": "mma",
      "org": "Cage Warriors",
-     "title": "Cage Warriors 218: Dublin",
+     "title": "Cage Warriors 218: Dublin: Simon vs. Catacoli",
      "date": "2027-03-06",
+     "headline": "Solomon Simon vs. Stefano Catacoli (lehká váha)",
      "venue": "RDS Arena",
      "city": "Dublin",
      "country": "Ireland",
@@ -435,7 +436,7 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-29T11:56:32.398Z",
+   "updatedAt": "2026-12-30T11:29:33.238Z",
    "count": 124,
    "events": [
     {
@@ -473,33 +474,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560716",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Hull City – Leeds United",
-     "date": "2026-12-29",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560719",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Tottenham – Brighton Hove",
-     "date": "2026-12-29",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560720",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Everton – Man City",
-     "date": "2026-12-29",
-     "time": "21:15",
-     "headline": "18. kolo"
     },
     {
      "id": "fd-560712",
@@ -1193,6 +1167,33 @@ const AUTO_DATA = {
      "headline": "16. kolo"
     },
     {
+     "id": "fd-565918",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Elversberg – Frankfurt",
+     "date": "2027-01-13",
+     "time": "18:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-565912",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Freiburg – HSV",
+     "date": "2027-01-13",
+     "time": "20:30",
+     "headline": "16. kolo"
+    },
+    {
+     "id": "fd-565915",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Union Berlin – SC Paderborn",
+     "date": "2027-01-13",
+     "time": "20:30",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-565916",
      "category": "football",
      "org": "Bundesliga",
@@ -1548,7 +1549,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-29T11:56:32.398Z",
+   "updatedAt": "2026-12-30T11:29:33.238Z",
    "count": 59,
    "events": [
     {
