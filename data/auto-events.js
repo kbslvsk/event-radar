@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-30T11:29:33.238Z",
+ "updatedAt": "2026-12-31T11:51:17.152Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,7 +277,7 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-30T11:29:33.238Z",
+   "updatedAt": "2026-12-31T11:51:17.152Z",
    "count": 13,
    "events": [
     {
@@ -436,8 +436,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-30T11:29:33.238Z",
-   "count": 124,
+   "updatedAt": "2026-12-31T11:51:17.152Z",
+   "count": 118,
    "events": [
     {
      "id": "fd-575285",
@@ -474,69 +474,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560712",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Fulham – Arsenal",
-     "date": "2026-12-30",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560713",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Coventry City – Brentford",
-     "date": "2026-12-30",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560715",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Newcastle – Nottingham",
-     "date": "2026-12-30",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560717",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Man United – Sunderland",
-     "date": "2026-12-30",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560721",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Crystal Palace – Bournemouth",
-     "date": "2026-12-30",
-     "time": "20:30",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560714",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Aston Villa – Liverpool",
-     "date": "2026-12-30",
-     "time": "21:15",
-     "headline": "18. kolo"
-    },
-    {
-     "id": "fd-560718",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Ipswich Town – Chelsea",
-     "date": "2026-12-30",
-     "time": "21:15",
-     "headline": "18. kolo"
     },
     {
      "id": "fd-560724",
@@ -1203,6 +1140,15 @@ const AUTO_DATA = {
      "headline": "⭐ šlágr, 16. kolo"
     },
     {
+     "id": "fd-565913",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Schalke – Bremen",
+     "date": "2027-01-14",
+     "time": "20:30",
+     "headline": "16. kolo"
+    },
+    {
      "id": "fd-565992",
      "category": "football",
      "org": "Bundesliga",
@@ -1549,7 +1495,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-30T11:29:33.238Z",
+   "updatedAt": "2026-12-31T11:51:17.152Z",
    "count": 59,
    "events": [
     {
