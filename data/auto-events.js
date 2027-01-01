@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2026-12-31T11:51:17.152Z",
+ "updatedAt": "2027-01-01T12:04:26.933Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,8 +277,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2026-12-31T11:51:17.152Z",
-   "count": 13,
+   "updatedAt": "2027-01-01T12:04:26.933Z",
+   "count": 16,
    "events": [
     {
      "id": "cage-warriors-2027-01-30",
@@ -397,17 +397,49 @@ const AUTO_DATA = {
      "url": "https://next-fight.com/en/event/one-championship-one-on-prime-video-51"
     },
     {
-     "id": "rizin-2026-12-31",
+     "id": "rizin-2027-03-06",
      "category": "mma",
      "org": "RIZIN",
-     "title": "Super Rizin 6: Shaidullaev vs. Akimoto",
-     "date": "2026-12-31",
-     "time": "02:00",
-     "headline": "Rajabali Shaidullaev vs. Kyoma Akimoto (pérová váha, o titul)",
-     "venue": "Vantelin Dome Nagoya",
-     "city": "Nagoya",
-     "country": "Aichi",
-     "url": "https://next-fight.com/en/event/rizin-ff-new-years-eve-event"
+     "title": "RIZIN Landmark Vol. 17: Laramie vs. Ito",
+     "date": "2027-03-06",
+     "headline": "Tony Laramie vs. Yuki Ito (muší váha, o titul)",
+     "venue": "Anabuki Arena Kagawa",
+     "city": "Takamatsu",
+     "country": "Kagawa",
+     "url": "https://next-fight.com/en/event/rizin-ff-landmark-vol-17-115992"
+    },
+    {
+     "id": "rizin-2027-03-27",
+     "category": "mma",
+     "org": "RIZIN",
+     "title": "RIZIN World Series in Hawaii",
+     "date": "2027-03-27",
+     "venue": "Neal S. Blaisdell Center",
+     "city": "Honolulu",
+     "country": "Hawaii",
+     "url": "https://next-fight.com/en/event/rizin-ff-world-series-in-hawaii"
+    },
+    {
+     "id": "rizin-2027-04-24",
+     "category": "mma",
+     "org": "RIZIN",
+     "title": "Rizin 56: Hosokawa vs. Kim",
+     "date": "2027-04-24",
+     "headline": "Issa Hosokawa vs. Ken Min Kim (lehká váha)",
+     "venue": "Ariake Arena",
+     "city": "Koto",
+     "country": "Tokyo",
+     "url": "https://next-fight.com/en/event/rizin-ff-rizin-56"
+    },
+    {
+     "id": "rizin-2027-05-29",
+     "category": "mma",
+     "org": "RIZIN",
+     "title": "Super Rizin 7",
+     "date": "2027-05-29",
+     "city": "Mizuho PayPay Dome Fukuoka",
+     "country": "Fukuoka",
+     "url": "https://next-fight.com/en/event/rizin-ff-super-rizin-7"
     },
     {
      "id": "we-love-mma-2027-02-13",
@@ -436,8 +468,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2026-12-31T11:51:17.152Z",
-   "count": 118,
+   "updatedAt": "2027-01-01T12:04:26.933Z",
+   "count": 122,
    "events": [
     {
      "id": "fd-575285",
@@ -971,6 +1003,15 @@ const AUTO_DATA = {
      "headline": "19. kolo"
     },
     {
+     "id": "fd-564822",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Levante – Espanyol",
+     "date": "2027-01-15",
+     "time": "21:00",
+     "headline": "20. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1147,6 +1188,15 @@ const AUTO_DATA = {
      "date": "2027-01-14",
      "time": "20:30",
      "headline": "16. kolo"
+    },
+    {
+     "id": "fd-565925",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Stuttgart – Mainz",
+     "date": "2027-01-15",
+     "time": "20:30",
+     "headline": "17. kolo"
     },
     {
      "id": "fd-565992",
@@ -1443,6 +1493,24 @@ const AUTO_DATA = {
      "headline": "19. kolo"
     },
     {
+     "id": "fd-558440",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Parma – Inter",
+     "date": "2027-01-15",
+     "time": "18:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-558448",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Atalanta – Roma",
+     "date": "2027-01-15",
+     "time": "20:45",
+     "headline": "20. kolo"
+    },
+    {
      "id": "fd-558419",
      "category": "football",
      "org": "Serie A",
@@ -1495,21 +1563,9 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2026-12-31T11:51:17.152Z",
+   "updatedAt": "2027-01-01T12:04:26.933Z",
    "count": 59,
    "events": [
-    {
-     "id": "tm-Z698xZu0Z1krFAUqa",
-     "category": "concert",
-     "org": "SILVESTROVSKÉ PECKY",
-     "title": "SILVESTROVSKÉ PECKY",
-     "date": "2026-12-31",
-     "time": "20:00",
-     "venue": "O2 Arena",
-     "city": "Praha 9",
-     "country": "Czech Republic",
-     "url": "https://www.ticketmaster.cz/event/silvestrovske-pecky-vstupenky/788176749"
-    },
     {
      "id": "tm-Z698xZu0Z16vrF8vjx",
      "category": "concert",
@@ -2204,6 +2260,18 @@ const AUTO_DATA = {
      "city": "Vienna",
      "country": "Austria",
      "url": "https://www.ticketmaster.at/event/andreas-gabalier-arena-tour-2027-tickets/46826302"
+    },
+    {
+     "id": "tm-Z698xZ5rZ1kbob6e3",
+     "category": "concert",
+     "org": "Placebo",
+     "title": "Placebo - 30th Anniversary Tour",
+     "date": "2027-12-31",
+     "time": "23:59",
+     "venue": "Wiener Stadthalle - Halle D",
+     "city": "Vienna",
+     "country": "Austria",
+     "url": "https://www.ticketmaster.at/event/placebo-30th-anniversary-tour-%7C-10112026-tickets/611607092"
     }
    ]
   }
