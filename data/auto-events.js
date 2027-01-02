@@ -1,6 +1,6 @@
 // Generováno skriptem scripts/update.mjs – needituj ručně.
 const AUTO_DATA = {
- "updatedAt": "2027-01-01T12:04:26.933Z",
+ "updatedAt": "2027-01-02T11:01:54.805Z",
  "sources": {
   "mma": {
    "label": "MMA (Wikipedia)",
@@ -277,8 +277,8 @@ const AUTO_DATA = {
   "mmaFeeds": {
    "label": "Menší organizace (next-fight.com)",
    "ok": true,
-   "updatedAt": "2027-01-01T12:04:26.933Z",
-   "count": 16,
+   "updatedAt": "2027-01-02T11:01:54.805Z",
+   "count": 17,
    "events": [
     {
      "id": "cage-warriors-2027-01-30",
@@ -370,6 +370,17 @@ const AUTO_DATA = {
      "city": "Ota",
      "country": "Tokyo",
      "url": "https://next-fight.com/en/event/one-championship-one-samurai-7"
+    },
+    {
+     "id": "one-2027-01-22",
+     "category": "mma",
+     "org": "ONE",
+     "title": "One Friday Fights 184",
+     "date": "2027-01-22",
+     "venue": "Lumpinee Boxing Stadium",
+     "city": "Bangkok",
+     "country": "Thailand",
+     "url": "https://next-fight.com/en/event/one-championship-one-friday-fights-184"
     },
     {
      "id": "one-2027-01-29",
@@ -468,8 +479,8 @@ const AUTO_DATA = {
   "football": {
    "label": "Fotbal (football-data.org)",
    "ok": true,
-   "updatedAt": "2027-01-01T12:04:26.933Z",
-   "count": 122,
+   "updatedAt": "2027-01-02T11:01:54.805Z",
+   "count": 141,
    "events": [
     {
      "id": "fd-575285",
@@ -506,15 +517,6 @@ const AUTO_DATA = {
      "date": "2027-01-27",
      "time": "21:00",
      "headline": "ligová fáze, 8. kolo"
-    },
-    {
-     "id": "fd-560724",
-     "category": "football",
-     "org": "Premier League",
-     "title": "Leeds United – Everton",
-     "date": "2027-01-01",
-     "time": "21:00",
-     "headline": "19. kolo"
     },
     {
      "id": "fd-560730",
@@ -686,6 +688,69 @@ const AUTO_DATA = {
      "date": "2027-01-07",
      "time": "21:00",
      "headline": "20. kolo"
+    },
+    {
+     "id": "fd-560748",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Coventry City – Everton",
+     "date": "2027-01-16",
+     "time": "13:30",
+     "headline": "21. kolo"
+    },
+    {
+     "id": "fd-560743",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Man City – Nottingham",
+     "date": "2027-01-16",
+     "time": "16:00",
+     "headline": "21. kolo"
+    },
+    {
+     "id": "fd-560744",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Chelsea – Sunderland",
+     "date": "2027-01-16",
+     "time": "16:00",
+     "headline": "21. kolo"
+    },
+    {
+     "id": "fd-560749",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Liverpool – Crystal Palace",
+     "date": "2027-01-16",
+     "time": "16:00",
+     "headline": "21. kolo"
+    },
+    {
+     "id": "fd-560750",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Hull City – Arsenal",
+     "date": "2027-01-16",
+     "time": "16:00",
+     "headline": "21. kolo"
+    },
+    {
+     "id": "fd-560751",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Newcastle – Fulham",
+     "date": "2027-01-16",
+     "time": "16:00",
+     "headline": "21. kolo"
+    },
+    {
+     "id": "fd-560746",
+     "category": "football",
+     "org": "Premier League",
+     "title": "Aston Villa – Man United",
+     "date": "2027-01-16",
+     "time": "18:30",
+     "headline": "21. kolo"
     },
     {
      "id": "fd-560759",
@@ -1012,6 +1077,42 @@ const AUTO_DATA = {
      "headline": "20. kolo"
     },
     {
+     "id": "fd-564820",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Villarreal – Alavés",
+     "date": "2027-01-16",
+     "time": "14:00",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-564827",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Atleti – Real Sociedad",
+     "date": "2027-01-16",
+     "time": "16:15",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-564826",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Real Betis – Deportivo",
+     "date": "2027-01-16",
+     "time": "18:30",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-564818",
+     "category": "football",
+     "org": "La Liga",
+     "title": "Málaga – Real Madrid",
+     "date": "2027-01-16",
+     "time": "21:00",
+     "headline": "20. kolo"
+    },
+    {
      "id": "fd-564925",
      "category": "football",
      "org": "La Liga",
@@ -1196,6 +1297,60 @@ const AUTO_DATA = {
      "title": "Stuttgart – Mainz",
      "date": "2027-01-15",
      "time": "20:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-565922",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "SC Paderborn – 1. FC Köln",
+     "date": "2027-01-16",
+     "time": "15:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-565923",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Hoffenheim – RB Leipzig",
+     "date": "2027-01-16",
+     "time": "15:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-565926",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "HSV – Augsburg",
+     "date": "2027-01-16",
+     "time": "15:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-565927",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "M'gladbach – Union Berlin",
+     "date": "2027-01-16",
+     "time": "15:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-565928",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Dortmund – Freiburg",
+     "date": "2027-01-16",
+     "time": "15:30",
+     "headline": "17. kolo"
+    },
+    {
+     "id": "fd-565921",
+     "category": "football",
+     "org": "Bundesliga",
+     "title": "Frankfurt – Bayern",
+     "date": "2027-01-16",
+     "time": "18:30",
      "headline": "17. kolo"
     },
     {
@@ -1511,6 +1666,33 @@ const AUTO_DATA = {
      "headline": "20. kolo"
     },
     {
+     "id": "fd-558443",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Cagliari – Como 1907",
+     "date": "2027-01-16",
+     "time": "15:00",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-558446",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Lazio – Bologna",
+     "date": "2027-01-16",
+     "time": "18:00",
+     "headline": "20. kolo"
+    },
+    {
+     "id": "fd-558445",
+     "category": "football",
+     "org": "Serie A",
+     "title": "Napoli – Fiorentina",
+     "date": "2027-01-16",
+     "time": "20:45",
+     "headline": "20. kolo"
+    },
+    {
      "id": "fd-558419",
      "category": "football",
      "org": "Serie A",
@@ -1563,7 +1745,7 @@ const AUTO_DATA = {
   "concert": {
    "label": "Koncerty (Ticketmaster)",
    "ok": true,
-   "updatedAt": "2027-01-01T12:04:26.933Z",
+   "updatedAt": "2027-01-02T11:01:54.805Z",
    "count": 59,
    "events": [
     {
